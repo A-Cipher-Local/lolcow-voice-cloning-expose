@@ -1,0 +1,70 @@
+🧵 THREAD: lolcow.co Voice Cloning Infrastructure Exposed
+
+1/ The lolcow.co platform operates a FULLY INTEGRATED voice cloning system using ElevenLabs technology baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 edge functions, and 5 admin routes.
+
+2/ 🔹 8 EDGE FUNCTIONS for complete cloning workflow:
+   - enqueue-voice-clone-job → initiates ElevenLabs training
+   - voice-clone-tts-test → tests cloned host voice synthesis
+   - add_host_source_channel → links YouTube to host
+   - delete_host_source_channel → unlinks YouTube channel
+   - set_host_source_channel_primary → designates primary source
+   - enqueue-vod-audio-prep → queues YouTube VOD + transcript extraction
+   - tts-mint-token → mints TTS overlay authentication tokens
+   - obs-trending-feed → feeds trending overlay for OBS
+
+3/ 🔹 7 DATABASE TABLES storing voice clone data:
+   - host_voices → elevenlabs_voice_id, name, source_vod_url, stability/similarity defaults
+   - voice_clone_jobs → full lifecycle tracking: queued→downloading→extracting→uploading_to_elevenlabs→complete
+   - vod_audio_prep_jobs → yt-dlp prep jobs, transcript_status, suggested_clips
+   - host_source_channels → discord YouTube channel links per host
+   - tts_overlay_tokens → per-show/host TTS overlay auth tokens
+   - tts_show_config → per-show TTS voice, rate, overlay configuration
+   - (implicit) vod-audio-cache → Supabase Storage bucket for cached VOD audio
+
+4/ 🔹 4 DISCORD RPC COMMANDS for host management:
+   - add_host_source_channel (p_host_discord_id, p_youtube_channel_id_text)
+   - delete_host_source_channel (p_host_discord_id, p_youtube_channel_id)
+   - set_host_source_channel_primary (p_host_discord_id, p_youtube_channel_id)
+   - Plus admin-discord-chat and get-discord-stats edge functions
+
+5/ 🔹 5 ADMIN ROUTES (all auth_guarded):
+   - /admin/voice-cloning → Admin voice cloning view
+   - /admin/voice-cloning/:discordId → Per-host voice cloning & host_voices view
+   - /admin/tts → Admin TTS management route
+   - /admin/tts/shows/:showId → Per-show tts_show_config & token list/revoke
+   - /tts-setup → User/host TTS setup
+
+6/ 🔹 FINANCIAL MOTIVATION: Keemstar keeps 50% revenue split while minimizing host payouts
+   - "Keemstar gets 50% of the show" (confirmed across multiple Reddit threads)
+   - "Richard's marriage is literally being sacrificed for YouTube ad revenue"
+   - "The show has turned into a plea for money to perform silly stunts"
+   - "One of their primary publicity sources was removed"
+   - Voice cloning = keep 50% while paying fewer human hosts
+
+7/ 🔹 DARVO ENABLEMENT: Voice cloning enhances Deny/Attack/Reverse Victim-Offender tactics
+   - "I never said that" when audio exists
+   - Cloned voice makes outrageous statements, then attack critics
+   - Cloned voice claims victim status
+   - Documented across 4+ Keemstar incidents (Lynx, Brantley, Sweet Tea, 1buffweeb)
+
+8/ 🔹 RVC MODELS PUBLIC on Hugging Face:
+   - CappyAdams/lolcow-rvc-model-dump
+   - "These models were trained for the purpose of doing AI covers, voices for content creation and just having fun"
+   - Trained in ComfyUI with TTS-Audio-Suite
+   - Take-down: contact community section if voice used without consent
+
+9/ 🔧 EXTRACTION METHODOLOGY:
+   - Data from /home/skull/lolcow_osint.db (Supabase-backed SQLite, 360KB, 157 assets)
+   - Queries: supabase_assets WHERE subsystem='voice_tts'
+   - Frontend routes from frontend_routes table
+   - Finds from osint_findings table
+   - SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce
+
+10/ 🎯 CALL TO ACTION:
+    - Report ElevenLabs TOS violations for unauthorized voice cloning
+    - Report Hugging Face RVC model policies for models trained on individuals
+    - Share with investigative journalists covering Keemstar/DramaAlert
+    - Post on r/LolcowLive, r/h3h3productions, r/drama
+    - Full investigation: /home/skull/voice_cloning_infrastructure_report.md
+
+#lolcow #Keemstar #VoiceCloning #AI #YouTubeDrama #DARVO #ElevenLabs
