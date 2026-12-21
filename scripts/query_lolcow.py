@@ -1,0 +1,43 @@
+from db_helper import connect_readonly
+#!/usr/bin/env python3
+import re, sqlite3, sys
+
+DB_PATH = "lolcow_osint.db"
+
+def normalize_fts_query(raw: str) -> str:
+    # Quote hyphenated words like bot-api unless already wrapped in quotes
+    def repl(match: re.Match) -> str:
+        token = match.group(0)
+        if token.startswith('"') and token.endswith('"'):
+            return token
+        if "-" in token and token.upper() not in {"AND", "OR", "NOT", "NEAR"}:
+            return f'"{token}"'
+        return token
+
+    return re.sub(r'"[^"]*"|\S+', repl, raw.strip())
+
+def main():
+    if len(sys.argv) < 2:
+        print("Usage: python3 query_lolcow.py <fts_query> [source_table]")
+        sys.exit(1)
+
+    fts_query = normalize_fts_query(sys.argv[1])
+    table_filter = sys.argv[2] if len(sys.argv) > 2 else None
+
+    conn = connect_readonly(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    sql = "SELECT source_table, identifier, category, details FROM osint_fts WHERE osint_fts MATCH ?"
+    params = [fts_query]
+    if table_filter:
+        sql += " AND source_table = ?"
+        params.append(table_filter)
+
+    rows = conn.execute(sql, params).fetchall()
+    conn.close()
+
+    print(f"Matches for '{fts_query}': {len(rows)}")
+    for r in rows:
+        print(f"  [{r['source_table']}] {r['identifier']} ({r['category']}) -> {r['details']}")
+
+if __name__ == "__main__":
+    main()
