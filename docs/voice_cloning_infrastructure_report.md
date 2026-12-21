@@ -10,7 +10,7 @@
 
 ## **📋 EXECUTIVE SUMMARY**
 
-The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 edge functions, 5 database tables, and 5 admin routes.
+The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 documented voice-cloning edge functions (within the 28-function `voice_tts` subsystem), 6 database tables + 1 storage bucket, and 5 admin routes.
 
 **Key Finding:** The voice cloning system enables:
 - Host voice replication via ElevenLabs
@@ -40,7 +40,7 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 ## **📋 VOICE CLONING COMPONENTS EXPOSED**
 
-### **1. Database Tables (7 tables)**
+### **1. Database Tables & Storage (6 tables + 1 storage bucket)**
 
 | **Table** | **Fields** | **Purpose** |
 |-----------|-----------|-------------|
@@ -52,7 +52,7 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 | `tts_show_config` | Per-show TTS voice, rate, and overlay configuration | Show-specific TTS settings |
 | `vod-audio-cache` | Supabase Storage bucket | Cached yt-dlp VOD audio (3600s signed URL TTL) |
 
-### **2. Edge Functions (8 functions)**
+### **2. Edge Functions (8 documented voice-cloning functions)**
 
 | **Function** | **Input** | **Output** | **Purpose** |
 |--------------|-----------|------------|-------------|
@@ -71,7 +71,7 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 |------------|-------------|------------|
 | `vod-audio-cache` | Cached yt-dlp VOD audio | `.storage.from('vod-audio-cache').createSignedUrl()` (default 3600s TTL) |
 
-### **4. Discord RPC Commands (4 commands)**
+### **4. Discord RPC Commands (3 documented commands)**
 
 | **Command** | **Parameters** | **Effect** |
 |-------------|----------------|------------|
