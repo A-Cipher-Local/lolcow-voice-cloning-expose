@@ -1,8 +1,18 @@
 # Keem / Lolcow Infrastructure & Voice-Cloning Dossier
 
-Public, read-only research notes documenting:
-- Backend schema/artifact notes (`docs/voice_cloning_infrastructure_report.md`)
-- Domain reconciliation snapshot (`exports/reconciliation_delta.json`)
-- Merged analysis scripts (`scripts/`)
+Sanitized, read-only research notes staged for public sharing. Unrelated case files, local databases, credentials, and personal records are intentionally excluded.
 
-> Note: Source notes distinguish between verified schema/public captures and unverified/provisional hypotheses. No private databases or unrelated case files are included.
+## Included Files
+- `docs/voice_cloning_infrastructure_report.md` — Primary investigation write-up (updated baseline).
+- `docs/lolcow_remediation_checklist.md` — Remediation notes.
+- `docs/media_outreach_email.txt` — Draft outreach pitch.
+- `docs/one_liner_summary.txt` — Short summary draft.
+- `docs/reddit_post.txt` — Draft Reddit post.
+- `docs/twitter_simple.txt` — Draft thread text.
+- `exports/reconciliation_delta.json` — Exported reconciliation snapshot.
+- `scripts/` — Local query, DNS audit, chunk-fetch, and bridge helper scripts.
+
+## Evidence & Scope Caveats
+- **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.
+- **Internal count drift:** Line 31 of `docs/voice_cloning_infrastructure_report.md` still lists `28 edge functions + 7 tables` inside the `voice_tts` row, whereas the executive summary and Section 1 refer to `6 database tables + 1 storage bucket` and `3 documented commands`.
+- **Unverified claims:** Revenue-split quotes, intent/DARVO interpretations, and subsystem totals in the social/outreach drafts reflect draft commentary rather than independently audited proof inside this repo.
