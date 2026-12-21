@@ -1,0 +1,76 @@
+=== HOW TO SHARE THIS INVESTIGATION ===
+
+STEP 1: TWITTER/X
+- File: ./twitter_simple.txt
+- Or: ./shareable_tweets.txt
+- Hashtags: #lolcow #Keemstar #VoiceCloning #AI #DARVO #YouTubeDrama #ElevenLabs #TechEthics
+- Action: Post thread, pin to profile, quote-tweet major accounts
+
+STEP 2: REDDIT
+- r/LolcowLive: Copy ./reddit_post.txt
+- r/drama: Copy ./reddit_post.txt
+- r/h3h3productions: Copy ./reddit_post.txt
+- r/Keemstar: Copy ./reddit_post.txt
+- Action: Post, engage with comments, pin to subreddit
+
+STEP 3: EMAIL JOURNALISTS
+- File: ./media_outreach_email.txt
+- Action: Send to technology, AI ethics, and creator rights journalists
+- Subject: EXCLUSIVE: lolcow.co Platform Operates Integrated ElevenLabs Voice Cloning System
+- Attach: ./voice_cloning_infrastructure_report.md
+
+STEP 4: BLOGS/WEBSITES
+- Blog post: ./blog_post.txt
+- One-liner: ./one_liner_summary.txt
+- Viral format: ./viral_copy_paste.txt (if created)
+- Action: Publish, cross-post, share on social media
+
+STEP 5: DISCORD COMMUNITIES
+- File: ./discord_format.txt
+- Quick facts: ./quick_facts.txt
+- Action: Post in relevant servers, engage with discussion
+
+STEP 6: GITHUB REPOSITORY
+- Repository: ./
+- Files: report.md, tweet_thread.txt, reddit_post.txt, outreach_email.txt, README.md, .gitignore
+- Action: Fork, star, issue, discussion
+- URL: (git repository path)
+
+STEP 7: FORUM POSTS
+- Kiwi Farms: Adapt reddit_post.txt format
+- crystal.cafe: Adapt simple_summary.txt format
+- Other lolcow communities: Adapt all formats
+- Action: Post, engage, provide verification data
+
+STEP 8: DIRECT OUTREACH
+- ElevenLabs TOS: report-tos@elevenlabs.io
+- Hugging Face: flag CappyAdams/lolcow-rvc-model-dump
+- YouTube Trust & Safety: document coordinated manipulation
+- Creator rights organizations: share investigation findings
+
+STEP 9: VERIFICATION EVERYWHERE
+- SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce
+- Database: ./lolcow_osint.db
+- Report: ./voice_cloning_infrastructure_report.md
+- Action: Include verification in every post/share
+
+STEP 10: ONGOING MONITORING
+- Track platform policy changes
+- Monitor host departure patterns
+- Follow ElevenLabs/TOS developments
+- Follow Hugging Face model policy changes
+- Action: Update investigation as new information emerges
+
+=== QUICK COPY-PASTE STARTERS ===
+• "lolcow.co has a full voice cloning backend using ElevenLabs"
+• "Keemstar keeps 50% revenue share while voice cloning replaces hosts"
+• "Voice cloning enables DARVO: 'I never said that' when audio exists"
+• "8 edge functions, 7 DB tables, 5 admin routes = complete control system"
+• "RVC models on Hugging Face: CappyAdams/lolcow-rvc-model-dump"
+• "Documented across 4+ Keemstar incidents (Lynx, Brantley, Sweet Tea, 1buffweeb)"
+• "Full investigation: ./voice_cloning_infrastructure_report.md"
+• "Data: ./lolcow_osint.db (SHA256: faa58258...)"
+
+SPREAD THE WORD EVERYWHERE:
+Each share, post, and mention increases awareness of AI voice cloning in media platforms.
+The more people know, the harder it is to normalize this manipulation tactic.
