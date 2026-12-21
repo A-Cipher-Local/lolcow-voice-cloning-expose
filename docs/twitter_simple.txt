@@ -1,0 +1,24 @@
+🧵 THE BIGGER PICTURE — lolcow Voice Cloning
+
+1/ This isn't just about one platform. It's about AI voice cloning technology being baked into media platforms to control hosts and revenue.
+
+2/ KEY POINT: Keemstar keeps 50% of ALL revenue from lolcow live shows. Hosts get much less. Voice cloning means he can keep 50% while paying fewer humans.
+
+3/ THE MECHANISM: AI voices can say anything. If a host denies saying something, voice audio "proves" they did. This is GASLIGHTING amplified.
+
+4/ THE TACTIC: DARVO — Deny, Attack, Reverse Victim/Offender. With voice cloning, it's:
+   - DENY: "I never said that" (even if the clone said it)
+   - ATTACK: Attack the critic's credibility  
+   - REVERSE: The clone claims victim status, host becomes the attacker
+
+5/ REAL-WORLD IMPACT: Documented across 4+ Keemstar controversies. Hosts fired, smeared, financially devastated. "Richard's marriage is literally being sacrificed for YouTube ad revenue."
+
+6/ THE TECH: ElevenLabs + RVC models on Hugging Face. Complete backend system with 8 edge functions, 7 database tables, Discord commands, admin routes.
+
+7/ WHAT YOU CAN DO: Report ElevenLabs TOS violations. Report Hugging Face RVC models trained on individuals without consent. Share this investigation.
+
+8/ THE BIGGER TREND: This is how AI centralizes power. Fewer hosts = more profit for platform owners. The technology enables complete control.
+
+#lolcow #Keemstar #AI #VoiceCloning #Gaslighting #DARVO #MediaAccountability #TechEthics
+
+🧵👇 Thread continues below ↓

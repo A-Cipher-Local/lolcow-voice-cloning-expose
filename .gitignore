@@ -1,0 +1,7 @@
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.lock
+.env
+*.bak

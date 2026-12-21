@@ -1,0 +1,38 @@
+{
+  "source_epoch_id": "lolcow_osint_2026-12-19",
+  "entities": {
+    "lolcow_co": {
+      "source": "subdomains.csv export",
+      "domains": [
+        "bot-api.lolcow.co",
+        "cdn.lolcow.co",
+        "checkout.lolcow.co",
+        "discord.lolcow.co",
+        "lolcow.co",
+        "lolcowlive.xyz",
+        "lolcowtcg.com",
+        "www.lolcow.co"
+      ],
+      "unique_hosts": 8,
+      "note": "CSV export \u2014 not dramaalert.com"
+    },
+    "dramaalert_com": {
+      "source": "osint_recon.db domain_recon_snapshots + domain_recon_notes",
+      "cert_count": 322,
+      "unique_ct_hosts": 9,
+      "http_status": 520,
+      "notes": [
+        "id=1 (12:39:00Z): CT rows=322, unique_hosts=8",
+        "id=6 (13:09:41Z): cert_count=321, unique_ct_hosts=9, http_status=520",
+        "id=7 (13:27:27Z): cert_count=322, unique_ct_hosts=9, http_status=520",
+        "id=8 (13:35:57Z): cert_count=322, unique_ct_hosts=9, http_status=520"
+      ],
+      "disposition": "retain as latest dramaalert.com DB baseline; do not promote into cluster or modify .db files"
+    }
+  },
+  "contradiction": {
+    "description": "subdomains.csv contains lolcow.co domains; DB snapshots contain dramaalert.com baseline with http_status=520",
+    "resolution": "Keep both raw artifacts untouched for FOIA/records hygiene; use sidecar to pin sources separately"
+  },
+  "generated": "2026-12-19T17:53:06Z"
+}
