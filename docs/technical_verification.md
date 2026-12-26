@@ -54,6 +54,12 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 - Revenue-share quotes, intent/DARVO interpretations, and the "50% while paying fewer humans" narrative remain separate commentary and are not established by this technical surface.
 - The cache initially contained 56 zero-byte placeholders; that has been repaired, but any earlier analysis that relied only on those filenames remains weaker than a live re-fetch.
 
+## Manifest integrity and external assets
+
+- All 157 rows in `scripts/supa_dump.txt` have their asset name present in the cited chunk (157/157).
+- The consent log table/schema is not in the 157-asset dump; only the client's `consent_log_id` reference and returned ID are visible.
+- The cited Hugging Face model dump exists: the API returns HTTP 200 for `CappyAdams/lolcow-rvc-model-dump`, pipeline `audio-to-audio`, tags `lolcow`/`youtube`/`rvc`, 10 files including `.pth`/`.index` pairs for ElamDoesTiktok, NovaOnline, and Pouboy, last modified 2026-09-12, 0 downloads. The README contains the quoted purpose and the community-section takedown offer. This verifies the asset's existence and wording, not how it was used.
+
 ## Fetched chunks
 
 | File | Size | SHA-256 |

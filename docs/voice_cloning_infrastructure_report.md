@@ -106,6 +106,8 @@ The clone-job submission also returns a `consent_log_id` linking to the consent 
 
 **Access:** `https://huggingface.co/CappyAdams/lolcow-rvc-model-dump`
 
+Verified 2026-12-26: the repo resolves via the Hugging Face API (audio-to-audio; tags `lolcow`, `youtube`, `rvc`; 10 files including `.pth`/`.index` pairs for ElamDoesTiktok, NovaOnline, and Pouboy; last modified 2026-09-12; 0 downloads). The README contains the quoted purpose and the community-section takedown offer.
+
 ---
 
 ## **📊 FINANCIAL MOTIVATION ANALYSIS**
