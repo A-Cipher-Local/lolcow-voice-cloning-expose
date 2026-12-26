@@ -1,4 +1,8 @@
-import re, sqlite3, subprocess
+import re, sqlite3, subprocess, pathlib
+from pathlib import Path
+import sys
+sys.path.append('/home/skull')
+from db_helper import connect_readonly
 
 INDEX_URL = "https://www.lolcow.co/assets/index-DpxFxTyJ.js"
 BASE = "https://www.lolcow.co/assets"
@@ -12,7 +16,7 @@ for c in chunks:
     for h in set(re.findall(r"\b(?:[a-z0-9-]+\.)*lolcow\.co\b", js, flags=re.I)):
         bundle_hosts.setdefault(h.lower(), []).append(c)
 
-conn = connect_readonly("lolcow_osint.db")
+conn = connect_readonly(Path("/home/skull/lolcow_osint.db"))
 conn.row_factory = sqlite3.Row
 dns_rows = conn.execute("SELECT domain, record_type, value FROM dns_records").fetchall()
 conn.close()
