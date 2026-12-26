@@ -10,7 +10,7 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 - The `source_chunk` names in `scripts/supa_dump.txt` and the database are accurate, but the local cache was not. Every row below was confirmed by a live re-fetch, not by the cached placeholder.
 - The repaired cache is local only and is not committed to the dossier repository.
 
-**Full-corpus scan:** all 77 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They reference 20 distinct edge-function names and 46 distinct RPC names across all subsystems. The dump's 28 edge functions / 47 RPCs exceed that because some are called via direct fetch with hardcoded URLs — for example, `admin-manage-manual-token` is called with POST to add a manual token and DELETE `?user_id=` to revoke one. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
+**Full-corpus scan:** all 77 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They reference 20 distinct edge-function names and 46 distinct RPC names across all subsystems. The dump's 28 edge functions / 47 RPCs exceed that because some are called via direct fetch with hardcoded URLs — for example, `admin-manage-manual-token` is called with POST to add a manual token and DELETE `?user_id=` to revoke one. That endpoint manages virtual Discord account-link tokens (exempting a user from re-authentication), not TTS overlay tokens. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
 
 ## Verified client-side surface
 

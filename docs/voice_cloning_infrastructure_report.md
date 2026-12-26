@@ -52,6 +52,8 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 | `tts_show_config` | Per-show TTS voice, rate, and overlay configuration | Show-specific TTS settings |
 | `vod-audio-cache` | Supabase Storage bucket | Cached yt-dlp VOD audio (3600s signed URL TTL) |
 
+The clone-job submission also returns a `consent_log_id` linking to the consent affirmation; the job status page displays that ID.
+
 ### **2. Voice-Cloning Endpoints (8 documented: 5 edge functions + 3 RPCs)**
 
 | **Function** | **Input** | **Output** | **Purpose** |
