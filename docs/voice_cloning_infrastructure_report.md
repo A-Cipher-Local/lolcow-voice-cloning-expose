@@ -10,7 +10,7 @@
 
 ## **📋 EXECUTIVE SUMMARY**
 
-The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 documented voice-cloning edge functions (within the 28-function `voice_tts` subsystem), 6 database tables + 1 storage bucket, and 5 admin routes.
+The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 documented voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, and 5 admin routes.
 
 **Key Finding:** The voice cloning system enables:
 - Host voice replication via ElevenLabs
@@ -20,6 +20,12 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 - Discord RPC command integration
 - Full admin management routes
 
+### Evidence status at a glance
+
+- **Verified client-side:** the 157-asset inventory in `scripts/supa_dump.txt`; the voice-related subset (5 edge functions + 3 RPCs, 6 tables, 1 storage bucket, 3 Discord RPC commands, 5 admin routes); the Hugging Face model dump's existence and README wording; and the admin-UI consent/token/token-URL behavior recorded in `technical_verification.md`.
+- **Not established:** server-side edge-function logic; whether queued jobs reach ElevenLabs; actual cloned voices in broadcasts; the 50% revenue split; host payout/headcount changes; and the four DARVO incidents. These are marked unsourced, alleged, or inference below.
+- **Source discipline:** this report does not treat a community quote, an alleged incident, or a causal inference as a verified fact. Where a claim is weaker than the inventory, it says so.
+
 ---
 
 ## **📊 INFRASTRUCTURE OVERVIEW**
@@ -28,13 +34,13 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 | **Subsystem** | **Asset Count** | **Purpose** |
 |---------------|-----------------|-------------|
-| `voice_tts` | 28 edge functions + 7 tables | Complete voice cloning workflow |
-| `discord_yt` | 11 edge functions + 9 tables | Discord/YouTube integration |
-| `merch_shop` | 8 edge functions + 10 tables | Shopify storefront, merch orders |
-| `lcx` | 4 edge functions + 9 tables | Virtual exchange/trading |
-| `moderation_core` | 5 edge functions + 10 tables | Admin roles, bans, curator access |
-| `streaming_content` | — | Voting, stream tools, story-media |
-| `infra_ops & shows_payroll` | 3 edge functions + 6 tables | IP lookup, device updates, payroll |
+| `voice_tts` | 15 assets: 5 edge functions + 3 RPCs + 6 tables + 1 storage bucket | Complete voice cloning workflow |
+| `discord_yt` | 32 assets: 8 edge functions + 8 RPCs + 16 tables | Discord/YouTube integration |
+| `merch_shop` | 23 assets: 9 edge functions + 1 RPC + 13 tables | Shopify storefront, merch orders |
+| `lcx` | 23 assets: 1 edge function + 13 RPCs + 9 tables | Virtual exchange/trading |
+| `moderation_core` | 35 assets: 2 edge functions + 15 RPCs + 17 tables + 1 storage bucket | Admin roles, bans, curator access |
+| `shows_payroll` | 23 assets: 0 edge functions + 6 RPCs + 16 tables + 1 storage bucket | Shift scheduling, payroll, host availability |
+| `infra_ops` | 6 assets: 3 edge functions + 1 RPC + 2 tables | Infrastructure operations |
 
 ---
 
@@ -44,15 +50,17 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 | **Table** | **Fields** | **Purpose** |
 |-----------|-----------|-------------|
-| `host_voices` | `elevenlabs_voice_id`, `name`, `source_vod_url`, `stability/similarity defaults` | Stores cloned ElevenLabs host voice profiles |
+| `host_voices` | `host_discord_id`, `elevenlabs_voice_id`, `elevenlabs_voice_name`, `source_vod_url`, `source_clip_duration_seconds`, `default_stability`, `default_similarity_boost`, `default_style`, `default_use_speaker_boost`, `is_active`, `settings` | Stores cloned ElevenLabs host voice profiles |
 | `voice_clone_jobs` | `queued → downloading → extracting → uploading_to_elevenlabs → complete` | Full tracking of clone job lifecycle |
-| `vod_audio_prep_jobs` | `yt-dlp prep jobs`, `transcript_status`, `suggested_clips` | YouTube VOD audio preparation |
-| `host_source_channels` | `p_host_discord_id`, `p_youtube_channel_id_text`, `p_channel_name`, `p_is_primary` | YouTube source channels per host |
-| `tts_overlay_tokens` | Per-show/host TTS overlay authentication tokens | Live stream TTS authentication |
+| `vod_audio_prep_jobs` | `youtube_video_id`, `status`, `storage_path`, `duration_seconds`, `transcript_status`, `suggested_clips`, `transcript_failure_reason` | YouTube VOD audio preparation |
+| `host_source_channels` | table: `youtube_channel_id`, `is_primary`, `notes`; RPC args: `p_host_discord_id`, `p_youtube_channel_id_text`, `p_channel_name`, `p_is_primary` | YouTube source channels per host |
+| `tts_overlay_tokens` | Per-show/host tokens; minted via `tts-mint-token` with `{showId, role}` and returned as an overlay URL | Live stream TTS authentication |
 | `tts_show_config` | Per-show TTS voice, rate, and overlay configuration | Show-specific TTS settings |
 | `vod-audio-cache` | Supabase Storage bucket | Cached yt-dlp VOD audio (3600s signed URL TTL) |
 
-### **2. Edge Functions (8 documented voice-cloning functions)**
+The clone-job submission also returns a `consent_log_id` linking to the consent affirmation; the job status page displays that ID.
+
+### **2. Voice-Cloning Endpoints (8 documented: 5 edge functions + 3 RPCs)**
 
 | **Function** | **Input** | **Output** | **Purpose** |
 |--------------|-----------|------------|-------------|
@@ -104,6 +112,8 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 **Access:** `https://huggingface.co/CappyAdams/lolcow-rvc-model-dump`
 
+Verified 2026-12-26: the repo resolves via the Hugging Face API (audio-to-audio; tags `lolcow`, `youtube`, `rvc`; 10 files including `.pth`/`.index` pairs for ElamDoesTiktok, NovaOnline, and Pouboy; last modified 2026-09-12; 0 downloads). The README contains the quoted purpose and the community-section takedown offer.
+
 ---
 
 ## **📊 FINANCIAL MOTIVATION ANALYSIS**
@@ -118,25 +128,30 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 | **Tommy C** | ~~25%~~ | Fired; shares bought out; later returned |
 | **Other hosts** | Varying | "More than half of current cast are no longer lolcows but just random people" |
 
+**Status:** every share in this table is an unsourced community claim or quote. No contracts, payout records, or payment data are in the dossier; the table is a claim map, not a financial disclosure.
+
 **Key Financial Points:**
-- "Keemstar gets 50% of the show" (confirmed across multiple Reddit threads)
+- "Keemstar gets 50% of the show" (quoted from community threads; no links or dates archived in this dossier)
 - "Richard's marriage is literally being sacrificed for YouTube ad revenue, split between Keem's 50% and the two-way cut"
 - "Keem monetizing Wings divorce has gotta be the saddest part of the redemption arc"
 - "Keemstar originally launched the Lolcow live stream, intending for DSP, Wings of Redemption, and Boogie2988 to profit from their hate"
 - "The show has turned into a plea for money to perform silly stunts"
 - "One of their primary publicity sources (which they benefited from) was removed"
 
-**Voice Cloning Financial Impact:**
-- **Reduced host payouts** — AI voices don't demand salary increases
-- **Maintain 50% split** — Fewer human hosts = more profit for Keemstar
-- **Content continuity** — Keep show running without paying departing hosts
-- **Eliminate leverage** — No human host to threaten with exposure/leaks
+**Voice Cloning Financial Impact (inference — not established by client-side evidence):**
+
+The tool's existence is compatible with the following business effects, but the dossier contains no payout, contract, headcount, or revenue data to confirm them:
+
+- **Lower host payouts** — If AI clones replace human hosts, salary or payout pressure could fall; this is not measured.
+- **Preserving a 50% split** — A fixed split would survive host replacement only if the split is actually 50%; that structure is unsourced. The "fewer humans" outcome is also unmeasured.
+- **Content continuity** — Replacing hosts could keep a show running between departures; unverified.
+- **Reduced host leverage** — Removing human hosts could reduce their bargaining power; unverified.
 
 ---
 
 ## **📊 DARVO TACTICS ENABLEMENT**
 
-Voice cloning enables enhanced DARVO (Deny, Attack, Reverse Victim and Offender) tactics:
+Voice cloning could amplify DARVO (Deny, Attack, Reverse Victim and Offender) tactics. That is a conceptual framework, not evidence that cloning was used in any incident:
 
 | **DARVO Stage** | **Voice Cloning Application** |
 |-----------------|------------------------------|
@@ -144,13 +159,26 @@ Voice cloning enables enhanced DARVO (Deny, Attack, Reverse Victim and Offender)
 | **2. ATTACK** | Use cloned voice to make outrageous statements, then attack critics |
 | **3. REVERSE VICTIM/OFFENDER** | Cloned voice claims victim status, original host attacked |
 
-**Documented Keemstar DARVO Incidents:**
+**Alleged Keemstar DARVO Incidents (not documented in this dossier):**
 - **Lynx / Former Employee (April 2025):** Denied flirtatious calls; attacked her stability; reversed as "abusive"
 - **Brantley (Fiancée):** Denied knowledge; attacked critics; reversed as "witch hunt victim"
 - **Sweet Tea (LCU Host):** Denied awareness; attacked her credibility; reversed as "unfair targeting"
 - **1buffweeb / Ex-Employee:** Denied firing; attacked as "disgruntled"; reversed as "ingratitude"
 
+**Verified video pointers (titles/channels only; they do not verify the allegations):**
+- "Fired Lolcow Live Employee 1BuffWeeb Tries To Interview DSP. Phil Trashes Keemstar" — Doody Streams, `GiCiboRA4Ms`.
+- "Keemstar's Over Lolcow Live, Billy the Fridge is Furious at Keem & One Buff Weeb Rejects the LCU" — Huggy Show, `JmEPt2jYehE`.
+- "NOVA ONLINE IS IN TROUBLE… | Kiwi Farms Goes After His Girlfriend" — 1_ BUFF-weeb, `Ygya755_h8A`.
+
+A search for "Somebody Vs Nobody" returned a different Stank Tank episode (`g2mt57NqDsc`), not the 2026-09-01 video described in prior notes; that reference remains unverified.
+
+**Correction / non-claim:** The allegation that Keemstar's marriage to Brantley was fake for tax purposes is not supported here. A 2018 federal tax-fraud case involved a different James Brantley and is unrelated. Do not present the marriage as a tax scheme.
+
 ---
+
+### **Public footprint**
+
+A public GitHub repo, `A-Cipher-Local/lolcow-voice-cloning-expose`, previously contained an older 13,711-byte snapshot that still said "confirmed across multiple Reddit threads" and "Documented Keemstar DARVO Incidents," and used older subsystem counts. As of 2026-12-26 that repo was synced to this corrected report and claim ledger; the older wording is no longer live. If you are using an older clone, replace it rather than citing it.
 
 ## **📊 EXTRACTION METHODOLOGY**
 
@@ -212,8 +240,8 @@ Create and share the `voice_cloning_infrastructure_report.md` file with:
 **Tweet-thread format:**
 1/ 🧵 voice cloning exposed on lolcow.co
 - Full ElevenLabs integration in Supabase backend
-- 8 edge functions for complete workflow
-- 7 database tables storing host voices
+- 8 voice-cloning endpoints (5 edge functions + 3 RPCs) for the complete workflow
+- 6 database tables + 1 storage bucket for host voices
 - Voice clones enable DARVO amplification
 - Financial: Keem keeps 50% while minimizing host payouts
 - RVC models publicly available on Hugging Face
@@ -260,14 +288,14 @@ Create and share the `voice_cloning_infrastructure_report.md` file with:
 
 ## **📊 CONCLUSION**
 
-The lolcow.co platform operates a **sophisticated voice cloning infrastructure** that integrates ElevenLabs technology across its entire backend. This system serves multiple motives:
+The lolcow.co platform operates a **sophisticated voice cloning infrastructure** that integrates ElevenLabs technology across its client-visible backend. That infrastructure is compatible with several possible motives, but intent is not established:
 
-- **Financial:** Keep the 50% revenue split while minimizing host payouts
-- **Operational:** Keep LCU/Live running without dependent, demanding hosts
-- **Power/Control:** Enable DARVO tactics, narrative management, host silencing
-- **Cultural:** Fit the "lolcow" entertainment model of "milking" targets
+- **Financial (possible):** keep a 50% revenue split while minimizing host payouts — the split and payout changes are unverified.
+- **Operational (possible):** keep LCU/Live running without dependent hosts — not measured.
+- **Power/Control (possible):** DARVO-style narrative management and host silencing — conceptual, not evidenced for any incident.
+- **Cultural (possible):** fit the "lolcow" entertainment model of "milking" targets — interpretive.
 
-**The voice cloning isn't just a tech demo — it's a strategic component of the Keemstar/lolcow live financial and power ecosystem.**
+**The voice cloning is not just a tech demo — it is a significant piece of platform infrastructure.** Whether it is a deliberate strategic component of the Keemstar/lolcow live financial and power ecosystem is an inference, not a finding: the client-side evidence establishes the capability and its integration, not the intent.
 
 **All data extracted from** `./lolcow_osint.db` (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15).
 

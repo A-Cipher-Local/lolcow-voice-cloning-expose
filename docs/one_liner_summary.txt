@@ -1,0 +1,11 @@
+LOLCow voice cloning: what the dossier verifies vs. what it doesn't
+
+Verified client-side: lolcow.co's public bundles include an ElevenLabs host-voice cloning workflow — 8 voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, 5 admin routes, and 3 Discord RPC commands. Separately, the Hugging Face RVC model dump exists and its README is public; its use is not established.
+
+Not verified: a 50% revenue share, lower host payouts, and DARVO escalation. Those are unsourced community claims/inferences, not findings; the dossier contains no financial records or incident documents.
+
+SHARE THIS FRAMING EVERYWHERE:
+#lolcow #Keemstar #VoiceCloning #AI #DARVO #YouTubeDrama
+
+FULL INVESTIGATION: ./voice_cloning_infrastructure_report.md
+DATA: ./lolcow_osint.db (SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce) — local snapshot, not included in the public repo

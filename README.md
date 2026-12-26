@@ -1,8 +1,27 @@
 # Keem / Lolcow Infrastructure & Voice-Cloning Dossier
 
-Public, read-only research notes documenting:
-- Backend schema/artifact notes (`docs/voice_cloning_infrastructure_report.md`)
-- Domain reconciliation snapshot (`exports/reconciliation_delta.json`)
-- Merged analysis scripts (`scripts/`)
+Sanitized, read-only research notes staged for public sharing. Unrelated case files, local databases, credentials, and personal records are intentionally excluded.
 
-> Note: Source notes distinguish between verified schema/public captures and unverified/provisional hypotheses. No private databases or unrelated case files are included.
+## Included Files
+- `docs/voice_cloning_infrastructure_report.md` — Primary investigation write-up (updated baseline).
+- `docs/technical_verification.md` — Live client-code verification of the voice-cloning surface (2026-12-26).
+- `docs/claim_ledger.md` — Evidence-status ledger for non-technical claims, financial quotes, and DARVO allegations (2026-12-26).
+- `docs/lolcow_remediation_checklist.md` — Remediation notes.
+- `docs/remediation_reconciliation.md` — Reconciles the root and dossier checklists; corrects the severity breakdown and the `[x]` vs Pending status conflict (2026-12-26).
+- `docs/media_outreach_email.txt` — Draft outreach pitch.
+- `docs/one_liner_summary.txt` — Short summary draft.
+- `docs/reddit_post.txt` — Draft Reddit post.
+- `docs/twitter_simple.txt` — Draft thread text.
+- `docs/share_instructions.txt` — Sharing workflow and safe copy-paste framing.
+- `exports/reconciliation_delta.json` — Exported reconciliation snapshot.
+- `scripts/` — Local query, DNS audit, chunk-fetch, and bridge helper scripts.
+
+## Claim Status
+
+`docs/claim_ledger.md` is the authority for what the dossier proves, quotes without a source, alleges without documentation, or infers. The 2026-12-26 correction pass relabeled unsourced 50% quotes as unverified and the four DARVO incidents as alleged/not documented in every public draft. The report's financial-impact and conclusion language is labeled inference, and its revenue table is marked as a claim map rather than a financial disclosure. See the ledger's "Publication-artifact corrections" table.
+
+## Evidence & Scope Caveats
+- **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.
+- **Count reconciliation:** Counts were checked against `scripts/supa_dump.txt` (157 assets: 28 edge functions, 47 RPCs, 79 tables, 3 storage buckets). `voice_tts` holds 15 assets (5 edge functions, 3 RPCs, 6 tables, 1 bucket). The public drafts use "8 voice-cloning endpoints" (5 edge functions + 3 RPCs), "6 tables + 1 bucket", and 3 host-source Discord RPC commands.
+- **Unverified claims:** Revenue-split quotes, intent/DARVO interpretations, and the "50% while paying fewer humans" narrative remain draft commentary rather than audited proof. The technical endpoint/table/bucket inventory was verified against live client bundles on 2026-12-26; server-side edge-function behavior is not public.
+- **Public footprint:** `A-Cipher-Local/lolcow-voice-cloning-expose` is public and contains an older 13,711-byte report snapshot with outdated counts and unsourced wording. The local report supersedes it; see the "Public footprint" section before publishing anything from the old snapshot.
