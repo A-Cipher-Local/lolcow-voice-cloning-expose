@@ -6,11 +6,11 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 
 ## Evidence integrity
 
-- `chunks_cache/` originally contained 60 files: 56 were 0-byte placeholders and only 4 had content. None of the 4 substantive files contained the voice-cloning strings. The cache was repaired the same day by re-fetching all 60 assets from `https://www.lolcow.co/assets/` (60/60 non-zero, 3.73 MB).
+- `chunks_cache/` originally contained 60 files: 56 were 0-byte placeholders and only 4 had content. None of the 4 substantive files contained the voice-cloning strings. The cache was repaired the same day by re-fetching the missing assets: first the 56 placeholders, then the 17 chunks referenced by the dump but not yet cached. It now holds 77 files, 0 zero-byte, 4.08 MB, with 51/51 dump-referenced chunks present.
 - The `source_chunk` names in `scripts/supa_dump.txt` and the database are accurate, but the local cache was not. Every row below was confirmed by a live re-fetch, not by the cached placeholder.
 - The repaired cache is local only and is not committed to the dossier repository.
 
-**Full-corpus scan:** all 60 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They contain 18 distinct edge-function names and 36 distinct RPC names across all subsystems. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
+**Full-corpus scan:** all 77 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They reference 20 distinct edge-function names and 46 distinct RPC names across all subsystems. The dump's 28 edge functions / 47 RPCs exceed that because some are called via direct fetch with hardcoded URLs — for example, `admin-manage-manual-token` is called with POST to add a manual token and DELETE `?user_id=` to revoke one. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
 
 ## Verified client-side surface
 
@@ -49,7 +49,7 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 - No public URL for the `lolcow-tts` repository; the UI names it but does not link it.
 - No evidence of actual cloned voices in broadcasts. This is client-visible capability and administration, not proof of use.
 - Revenue-share quotes, intent/DARVO interpretations, and the "50% while paying fewer humans" narrative remain separate commentary and are not established by this technical surface.
-- 56 of 60 local cache files are empty; any earlier analysis that relied only on those filenames is weaker than a live re-fetch.
+- The cache initially contained 56 zero-byte placeholders; that has been repaired, but any earlier analysis that relied only on those filenames remains weaker than a live re-fetch.
 
 ## Fetched chunks
 
