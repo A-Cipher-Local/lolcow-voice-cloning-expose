@@ -178,7 +178,7 @@ A search for "Somebody Vs Nobody" returned a different Stank Tank episode (`g2mt
 
 ### **Public footprint**
 
-A public GitHub repo, `A-Cipher-Local/lolcow-voice-cloning-expose` (public; 4 commits; last push 2026-12-21T01:05:07Z; 13 files / 35 KB), contains an earlier snapshot of this report (13,711 bytes). That snapshot still says "confirmed across multiple Reddit threads" and "Documented Keemstar DARVO Incidents," and uses the older subsystem counts. This report supersedes it. If the public repo is used for publication, sync it or add a correction notice; do not leave the older "Documented" wording live.
+A public GitHub repo, `A-Cipher-Local/lolcow-voice-cloning-expose`, previously contained an older 13,711-byte snapshot that still said "confirmed across multiple Reddit threads" and "Documented Keemstar DARVO Incidents," and used older subsystem counts. As of 2026-12-26 that repo was synced to this corrected report and claim ledger; the older wording is no longer live. If you are using an older clone, replace it rather than citing it.
 
 ## **📊 EXTRACTION METHODOLOGY**
 
