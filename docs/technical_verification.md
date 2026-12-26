@@ -42,12 +42,14 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 2. **Host/self-service token issuance is Phase 2; admin minting is live.** `AdminTtsShow-sXAK19hc.js` says: "Tokens are minted via the `scripts/seed-test-show.ts` CLI in the lolcow-tts repo for Phase 1. Self-service token minting from this UI is planned for Phase 2." That page is list/revoke only. The separate `AdminTtsUrls-Bgy6ZwMu.js` ("Dock & OBS URLs") says: "Each click mints a new token (old links keep working until revoked on the per-show Tokens tab)." So admins can mint on demand today; the Phase 1 CLI note refers to host/self-service issuance. The UI names a separate `lolcow-tts` repository but exposes no URL for it.
 3. **`recalculate_vod_revenue` is a SuperChat revenue operation**, not a voice-cloning operation; it returns `updated_events` and `total_usd`.
 4. **`obs-trending-feed` is a 120-second polling endpoint** for the OBS overlay.
+5. **There is a consent affirmation flow, but the host does not sign in the UI.** `AdminVoiceCloningHost-BxPXTdoH.js` has a "Confirm consent before cloning" modal: it states that ElevenLabs ToS require explicit consent, shows the host, clip timestamps/durations, total duration, and source URL, provides an optional notes field (max 1,000 characters, placeholder "signed agreement on file, dated 2026-05-03"), and requires a checkbox: "I affirm consent has been obtained from this host per the ElevenLabs Voice Cloning Terms of Service." It records the affirming admin's email and timestamp, submits `consent_notes`, and receives a `consent_log_id`; the job status page displays "Consent log: {id}". The system therefore logs an admin attestation, not a host-signed document.
 
 ## What this does not establish
 
 - No server-side edge-function code was available. Authorization, rate limits, and whether a queued job actually reaches ElevenLabs cannot be verified from the client.
 - No public URL for the `lolcow-tts` repository; the UI names it but does not link it.
 - No evidence of actual cloned voices in broadcasts. This is client-visible capability and administration, not proof of use.
+- The consent log records an admin's affirmation, optional notes, and a timestamp; it is not a host-signed agreement and does not attach a consent document.
 - Revenue-share quotes, intent/DARVO interpretations, and the "50% while paying fewer humans" narrative remain separate commentary and are not established by this technical surface.
 - The cache initially contained 56 zero-byte placeholders; that has been repaired, but any earlier analysis that relied only on those filenames remains weaker than a live re-fetch.
 
