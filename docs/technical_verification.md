@@ -32,10 +32,12 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 | `vod-audio-cache` | storage bucket | `createSignedUrl(path, 3600)` default TTL | verified |
 | `/admin/voice-cloning`, `/admin/voice-cloning/:discordId`, `/admin/tts`, `/admin/tts/shows/:showId`, `/tts-setup` | frontend routes | all `auth_guarded = 1` in `frontend_routes`; chunks reference the paths | verified |
 
+**Completeness check:** the nine chunks contain exactly three `functions.invoke` calls (`enqueue-voice-clone-job`, `enqueue-vod-audio-prep`, `obs-trending-feed`) and four `.rpc` calls (`add_host_source_channel`, `delete_host_source_channel`, `set_host_source_channel_primary`, `recalculate_vod_revenue`). No additional voice-cloning endpoint names appear in the client surface.
+
 ## New findings from the admin UI
 
 1. **The platform explicitly clones host voices with ElevenLabs Instant Voice Cloning.** `AdminVoiceCloning-BgQ-ATW8.js` says: "Admin-only tool for cloning host voices via ElevenLabs Instant Voice Cloning. Pick a host, map their YouTube channel(s), select a clean clip from a recent VOD, and generate a TTS-test sample. Consent must be obtained out-of-band per the ElevenLabs Voice Cloning Terms of Service."
-2. **Token issuance is currently CLI-based, not self-service.** `AdminTtsShow-sXAK19hc.js` says: "Tokens are minted via the `scripts/seed-test-show.ts` CLI in the lolcow-tts repo for Phase 1. Self-service token minting from this UI is planned for Phase 2." This is an admission that the admin UI cannot mint tokens today and that a separate `lolcow-tts` repository exists. No URL for that repo is exposed in the bundle.
+2. **Host/self-service token issuance is Phase 2; admin minting is live.** `AdminTtsShow-sXAK19hc.js` says: "Tokens are minted via the `scripts/seed-test-show.ts` CLI in the lolcow-tts repo for Phase 1. Self-service token minting from this UI is planned for Phase 2." That page is list/revoke only. The separate `AdminTtsUrls-Bgy6ZwMu.js` ("Dock & OBS URLs") says: "Each click mints a new token (old links keep working until revoked on the per-show Tokens tab)." So admins can mint on demand today; the Phase 1 CLI note refers to host/self-service issuance. The UI names a separate `lolcow-tts` repository but exposes no URL for it.
 3. **`recalculate_vod_revenue` is a SuperChat revenue operation**, not a voice-cloning operation; it returns `updated_events` and `total_usd`.
 4. **`obs-trending-feed` is a 120-second polling endpoint** for the OBS overlay.
 
