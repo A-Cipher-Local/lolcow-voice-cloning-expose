@@ -6,9 +6,11 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 
 ## Evidence integrity
 
-- `chunks_cache/` contains 60 files: 56 are 0-byte placeholders and only 4 have content. None of the 4 substantive files contains the voice-cloning strings.
+- `chunks_cache/` originally contained 60 files: 56 were 0-byte placeholders and only 4 had content. None of the 4 substantive files contained the voice-cloning strings. The cache was repaired the same day by re-fetching all 60 assets from `https://www.lolcow.co/assets/` (60/60 non-zero, 3.73 MB).
 - The `source_chunk` names in `scripts/supa_dump.txt` and the database are accurate, but the local cache was not. Every row below was confirmed by a live re-fetch, not by the cached placeholder.
-- Re-fetched copies are local only (`/home/skull/.hermes/cache/scratch/`); they are not part of the dossier repository.
+- The repaired cache is local only and is not committed to the dossier repository.
+
+**Full-corpus scan:** all 60 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They contain 18 distinct edge-function names and 36 distinct RPC names across all subsystems. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
 
 ## Verified client-side surface
 
