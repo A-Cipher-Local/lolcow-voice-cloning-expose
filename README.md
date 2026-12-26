@@ -7,6 +7,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/technical_verification.md` — Live client-code verification of the voice-cloning surface (2026-12-26).
 - `docs/claim_ledger.md` — Evidence-status ledger for non-technical claims, financial quotes, and DARVO allegations (2026-12-26).
 - `docs/lolcow_remediation_checklist.md` — Remediation notes.
+- `docs/remediation_reconciliation.md` — Reconciles the root and dossier checklists; corrects the severity breakdown and the `[x]` vs Pending status conflict (2026-12-26).
 - `docs/media_outreach_email.txt` — Draft outreach pitch.
 - `docs/one_liner_summary.txt` — Short summary draft.
 - `docs/reddit_post.txt` — Draft Reddit post.

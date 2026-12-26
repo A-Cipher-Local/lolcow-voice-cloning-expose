@@ -110,6 +110,8 @@ Source: ./lolcow_osint.db
 
 ---
 
-**Total Findings**: 12 (6 medium, 3 low, 3 info)  
+**Total Findings**: 12 (6 medium, 2 low, 4 info)  
 **Critical Path**: Address all 6 medium-severity findings first  
 **Next Step**: Begin remediation with Finding #1 (DELETE URL template) and Finding #12 (SHA-256 salt)
+
+**Reconciliation:** The root checklist uses section headings (6 medium, 2 low, 4 info) and marks 11 findings `[x]` / #10 `[ ]`. This checklist marks all 12 Pending. Because Finding #1's broken DELETE URL is still present, `[x]` cannot mean "fixed"; it likely means documented/acknowledged. Add a Status column and define the checkbox semantics. The root security audit's 8 hardening items include three not in this 12-item list (`sync-election-candidates`, `shopify-storefront`, `verify-youtube` / `voice-clone-tts-test`), so this checklist is a prioritized subset, not exhaustive. See `docs/remediation_reconciliation.md`.
