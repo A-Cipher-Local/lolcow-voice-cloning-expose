@@ -29,39 +29,53 @@ Status key:
 
 | # | Claim | Location | Evidence in dossier | Status | What would settle it |
 |---|---|---|---|---|---|
-| 9 | Keemstar gets 50% of the show ("confirmed across multiple Reddit threads") | Key financial points | Quote only; no thread URLs, dates, or archives | Unsourced | Archived thread links with dates, or payment/stream revenue records |
+| 9 | Keemstar gets 50% of the show (community quote; report now notes no links or dates archived) | Key financial points | Quote only; no thread URLs, dates, or archives | Unsourced | Archived thread links with dates, or payment/stream revenue records |
 | 10 | Richard's marriage is sacrificed for ad revenue, split between Keem's 50% and a two-way cut | Key financial points | Quote only | Unsourced | Same; ideally on-record interviews or filings |
 | 11 | Keem monetizes Wings of Redemption's divorce | Key financial points | Quote only | Unsourced | Same; avoid conflating public divorce filing with monetization intent |
 | 12 | Lolcow live launched intending DSP, Wings, and Boogie to profit from their hate | Key financial points | Assertion, no citation | Unsourced/interpretive | Contemporary announcements, interviews, or internal records |
 | 13 | "The show has turned into a plea for money to perform silly stunts" | Key financial points | Quote only | Unsourced | Archived thread/interview with context |
 | 14 | "One of their primary publicity sources (which they benefited from) was removed" | Key financial points | Vague assertion; no source identified | Unsourced | Identify the source, date, and removal action |
 | 15 | Voice cloning reduces host payouts, maintains the 50% split, preserves content continuity, and eliminates host leverage | "Voice Cloning Financial Impact" | Causal inference from the existence of the tool | Inference | Payout data, host contracts, headcount/timing, and platform records |
-| 16 | The platform maintains a 50% split "while paying fewer humans" | One-liner; exec summary | Combines unsourced 50% claim with unmeasured headcount change | Unsourced/inferential | Payout and headcount data over time |
+| 16 | The platform maintains a 50% split "while paying fewer humans" | One-liner (rewritten) and report revenue table | The one-liner now labels the split/payout claim unverified; the report table is a claim map, not a disclosure | Unsourced/inferential | Payout and headcount data over time |
 
 ## DARVO and incident claims
 
 | # | Claim | Location | Evidence in dossier | Status | What would settle it |
 |---|---|---|---|---|---|
 | 17 | DARVO = Deny, Attack, Reverse Victim/Offender; voice cloning could enable each stage | DARVO section | Conceptual framework plus speculative mapping | Conceptual | None for the definition; the application claims need separate evidence |
-| 18 | Lynx / former employee (April 2025): denied flirtatious calls, attacked her stability, reversed as "abusive" | "Documented" incidents list | Allegation only; no posts, records, or reporting | Alleged, undocumented | Contemporaneous posts, messages, filings, reporting, or on-record statements |
+| 18 | Lynx / former employee (April 2025): denied flirtatious calls, attacked her stability, reversed as "abusive" | Alleged incidents list (report now says "not documented in this dossier") | Allegation only; no posts, records, or reporting | Alleged, undocumented | Contemporaneous posts, messages, filings, reporting, or on-record statements |
 | 19 | Brantley (fiancée): denied knowledge, attacked critics, reversed as "witch hunt victim" | Same | Allegation only | Alleged, undocumented | Same |
 | 20 | Sweet Tea (LCU host): denied awareness, attacked credibility, reversed as "unfair targeting" | Same | Allegation only | Alleged, undocumented | Same |
 | 21 | 1buffweeb / ex-employee: denied firing, attacked as "disgruntled", reversed as "ingratitude" | Same | Allegation only | Alleged, undocumented | Same |
-| 22 | The incidents are "Documented" | Report heading and wording | No documents are present in the dossier | Misleading | Change to "alleged/unverified" unless documents are added |
+| 22 | The incidents were presented as "Documented" (earlier report wording) | Report heading and wording | No documents are present in the dossier | Resolved for wording — report now reads "Alleged ... (not documented in this dossier)"; the incidents themselves remain undocumented | Independent posts, records, filings, reporting, or on-record statements; wording changes do not make the allegations true |
 
 ## Motive and conclusion claims
 
 | # | Claim | Location | Evidence in dossier | Status | What would settle it |
 |---|---|---|---|---|---|
-| 23 | Motives are financial, operational, power/control, and cultural | Conclusion | Inference from the tool's existence and platform context | Inference | Evidence of decisions, incentives, and communications; avoid asserting intent |
-| 24 | Voice cloning is "a strategic component of the Keemstar/lolcow live financial and power ecosystem" | Conclusion | Interpretive synthesis | Inference | Same as #23; the word "strategic" implies intent |
+| 23 | Motives are financial, operational, power/control, and cultural | Conclusion (rewritten) | Inference from the tool's existence and platform context | Inference | Evidence of decisions, incentives, and communications; avoid asserting intent |
+| 24 | Voice cloning is "a strategic component of the Keemstar/lolcow live financial and power ecosystem" | Conclusion (rewritten) | The conclusion now labels deliberate strategic intent as an inference, not a finding | Inference | Same as #23; the word "strategic" implies intent |
 | 25 | Next step: report ElevenLabs ToS violations | Next steps | No ToS analysis or specific conduct mapped in the dossier | Unverified | Review the current ElevenLabs voice-cloning terms and map specific conduct to them |
 | 26 | The marriage to Brantley was fake for tax purposes / a tax scam | Prior research claims; not in the current report | No direct evidence; a 2018 tax-fraud case involved a different James Brantley and is unrelated | Unsupported | Marriage/tax records, filings, or on-record evidence; do not publish without them |
 | 27 | "Somebody Vs Nobody" (2026-09-01) as a 1buffweeb video | Prior session notes / 1buffweeb section | YouTube search returned a different Stank Tank episode (`g2mt57NqDsc`), not that title/date | Unverified | Exact title, channel, upload date, or URL |
 
-## Recommended edits
+## Status of recommended edits
 
-- Change "**Documented Keemstar DARVO Incidents:**" to "**Alleged Keemstar DARVO Incidents (not documented in this dossier):**".
-- Change "(confirmed across multiple Reddit threads)" to "(quoted from community threads; no links or dates archived in this dossier)".
-- Keep the financial-impact and motive language labeled as inference wherever it appears.
-- Do not publish rows 18–21 as fact; they are serious allegations requiring independent sourcing and legal review.
+- Applied: the report now reads "**Alleged Keemstar DARVO Incidents (not documented in this dossier):**" and the 50% quote is marked as a community quote with no archived links or dates.
+- Applied: the report's revenue-split table is marked as a claim map, and the financial-impact and conclusion language is labeled inference.
+- Applied: public drafts were corrected to stop calling the incidents "Documented" and the 50% quote "Confirmed." See "Publication-artifact corrections" below.
+- Open: rows 18–21 remain serious allegations requiring independent sourcing and legal review. Wording changes do not make them true.
+
+## Publication-artifact corrections
+
+| File | Issue | Status |
+|---|---|---|
+| `reddit_post.txt` (keem: `docs/reddit_post.txt`) | Used "Confirmed:" for an unsourced quote and "Documented" for allegations | Corrected to "Unverified community quotes" and "Alleged ... not documented in this dossier" |
+| `twitter_simple.txt` (keem: `docs/twitter_simple.txt`) | Same unsourced "Documented" wording and a "proves" implication | Corrected; DARVO labeled conceptual, audio described as a fabrication risk |
+| `media_outreach_email.txt` (keem: `docs/media_outreach_email.txt`) | Same "Documented"/"Confirmed" issues; strategic-infrastructure framing asserted intent | Corrected; possible effects labeled as not proven |
+| `one_liner_summary.txt` (keem: `docs/one_liner_summary.txt`) | Asserted the 50% split and DARVO escalation as fact | Rewritten to separate verified client-side inventory from unverified claims |
+| `blog_post.txt` (root) | Wrong counts (7 tables, 4 Discord commands, 8 edge functions) and unsourced "Multiple Reddit threads confirm" | Corrected to 5 edge + 3 RPC, 6 tables + 1 bucket, 3 Discord commands; unsourced quotes relabeled |
+| `quick_facts.txt` (root) | Same count errors; "confirmed by hosts" unsupported | Corrected counts and status; notes local DB is not in the public repo |
+| `share_instructions.txt` (root; keem: `docs/share_instructions.txt`) | Quick-copy line repeated "Documented"; stale repo/file list and wrong counts | Corrected; copy now warns that incidents are undocumented and lists actual repo files |
+
+Do not publish rows 18–21 as fact; they are serious allegations requiring independent sourcing and legal review.

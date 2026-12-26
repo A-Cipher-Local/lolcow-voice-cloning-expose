@@ -12,8 +12,13 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/one_liner_summary.txt` — Short summary draft.
 - `docs/reddit_post.txt` — Draft Reddit post.
 - `docs/twitter_simple.txt` — Draft thread text.
+- `docs/share_instructions.txt` — Sharing workflow and safe copy-paste framing.
 - `exports/reconciliation_delta.json` — Exported reconciliation snapshot.
 - `scripts/` — Local query, DNS audit, chunk-fetch, and bridge helper scripts.
+
+## Claim Status
+
+`docs/claim_ledger.md` is the authority for what the dossier proves, quotes without a source, alleges without documentation, or infers. The 2026-12-26 correction pass relabeled unsourced 50% quotes as unverified and the four DARVO incidents as alleged/not documented in every public draft. The report's financial-impact and conclusion language is labeled inference, and its revenue table is marked as a claim map rather than a financial disclosure. See the ledger's "Publication-artifact corrections" table.
 
 ## Evidence & Scope Caveats
 - **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.

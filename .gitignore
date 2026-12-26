@@ -6,3 +6,4 @@
 .env
 *.bak
 .worktrees/
+chunks_cache/

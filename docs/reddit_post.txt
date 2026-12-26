@@ -1,14 +1,14 @@
 📝 REDDIT POST: r/LolcowLive & r/drama
 
-**Title: lolcow.co Voice Cloning Infrastructure Exposed: Full ElevenLabs System Inside Platform Backend**
+**Title: lolcow.co Voice Cloning Workflow Found in Public Client Code**
 
 **Post:**
 
-Hey everyone. I've been investigating the lolcow.co platform's backend infrastructure and uncovered something significant: a fully integrated voice cloning system using ElevenLabs technology that's baked directly into the platform's Supabase backend.
+Hey everyone. I've been investigating the lolcow.co platform and found client-side evidence of an ElevenLabs host-voice cloning workflow baked into its Supabase-backed assets. The technical inventory below comes from live client bundles and a local Supabase asset dump; it is not a server-side audit.
 
-**WHAT WAS FOUND:**
+**WHAT WAS FOUND (client-side verified):**
 
-🔸 8 voice-cloning endpoints (5 edge functions + 3 RPCs) for the complete cloning workflow
+🔸 8 voice-cloning endpoints (5 edge functions + 3 RPCs)
 - enqueue-voice-clone-job, voice-clone-tts-test, add/delete_host_source_channel
 - set_host_source_channel_primary, enqueue-vod-audio-prep, tts-mint-token, obs-trending-feed
 
@@ -23,13 +23,15 @@ Hey everyone. I've been investigating the lolcow.co platform's backend infrastru
 🔸 3 Discord RPC commands for host source channel management
 🔸 5 admin routes (all auth_guarded) for full system management
 🔸 1 storage bucket (vod-audio-cache) with 3600s signed URL TTL for VOD audio
-🔹 RVC models publicly available on Hugging Face: CappyAdams/lolcow-rvc-model-dump
+🔹 RVC models publicly available on Hugging Face: CappyAdams/lolcow-rvc-model-dump (the asset exists; its use is not established)
 
-**FINANCIAL MOTIVATION:**
-Keemstar keeps the 50% revenue split while minimizing host payouts. Voice cloning = keep 50% while paying fewer human hosts. Confirmed: "Keemstar gets 50% of the show," "Richard's marriage is literally being sacrificed for YouTube ad revenue," "The show has turned into a plea for money."
+**FINANCIAL MOTIVATION (community claims, not verified in the dossier):**
 
-**DARVO ENABLEMENT:**
-Voice cloning enhances Deny/Attack/Reverse Victim-Offender tactics. "I never said that" when audio exists. Cloned voice makes outrageous statements, then attacks critics. Documented across 4+ Keemstar incidents (Lynx, Brantley, Sweet Tea, 1buffweeb).
+Keemstar is reported to keep a 50% revenue share while minimizing host payouts. Voice cloning is described as a way to keep 50% while paying fewer human hosts. The dossier contains these quoted community lines but no thread links, dates, payment records, or payout data: "Keemstar gets 50% of the show," "Richard's marriage is literally being sacrificed for YouTube ad revenue," "The show has turned into a plea for money."
+
+**DARVO ENABLEMENT (alleged, not documented in this dossier):**
+
+Voice cloning could amplify Deny/Attack/Reverse Victim-Offender tactics; that is a conceptual framework, not evidence of use. The dossier contains four alleged incidents (Lynx, Brantley, Sweet Tea, 1buffweeb) but no posts, records, or reporting. "I never said that" when audio exists is a fabrication risk, not proof.
 
 **EXTRACTED FROM:** ./lolcow_osint.db (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15)
 
@@ -38,7 +40,7 @@ Voice cloning enhances Deny/Attack/Reverse Victim-Offender tactics. "I never sai
 **DISCUSSION QUESTIONS:**
 1. How does this change your view of the LCU/Lolcow Live dynamic?
 2. Should ElevenLabs take action against unauthorized voice cloning on their platform?
-3. Does this explain the 50% revenue split structure better?
+3. How well does the infrastructure explain the reported 50% split, if that split is real?
 4. How does this affect your view of host departures (Boogie, Wings, Tommy C)?
 
 **UPVOTE if you find this kind of platform infrastructure investigation valuable.**

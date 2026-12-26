@@ -1,39 +1,39 @@
 📧 MEDIA OUTREACH EMAIL TEMPLATE
 
 **To:** [journalist@outlet.com]
-**Subject:** EXCLUSIVE: lolcow.co Platform Operates Integrated ElevenLabs Voice Cloning System
+**Subject:** lolcow.co Platform: Public Client Code Shows ElevenLabs Host-Voice Cloning Workflow
 
 **Dear [Journalist Name],**
 
-I'm writing to bring to your attention a significant investigation into the lolcow.co platform's backend infrastructure, which reveals a fully integrated voice cloning system using ElevenLabs technology baked directly into the platform's Supabase backend.
+I'm writing to bring to your attention an investigation into the lolcow.co platform's client-visible backend assets, which include an ElevenLabs host-voice cloning workflow built into its Supabase-backed infrastructure.
 
 **KEY FINDINGS:**
 
-1. **Full Infrastructure:** The platform operates 8 voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, 3 Discord RPC commands, and 5 admin routes — all dedicated to voice cloning workflow. This is core platform infrastructure, not a third-party add-on.
+1. **Client-side infrastructure:** The public bundles expose 8 voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, 3 Discord RPC commands, and 5 admin routes dedicated to the voice-cloning workflow. This is platform infrastructure visible to the client, not a third-party add-on. It does not establish server-side behavior or actual use.
 
-2. **Financial Motivation:** Keemstar maintains the 50% revenue split while minimizing host payouts. Voice cloning enables keeping 50% while paying fewer human hosts. Direct quotes from Reddit analysis: "Keemstar gets 50% of the show," "Richard's marriage is literally being sacrificed for YouTube ad revenue," "The show has turned into a plea for money to perform silly stunts."
+2. **Financial motivation (unverified community claims):** Community discussion reports that Keemstar maintains a 50% revenue split while minimizing host payouts, and that voice cloning could keep that split while paying fewer human hosts. The dossier contains these quotes but no thread links, dates, payment records, contracts, or payout data. Treat the 50% figure and the "fewer humans" outcome as unverified.
 
-3. **DARVO Enhancement:** Voice cloning enables amplified Deny/Attack/Reverse Victim and Offender tactics. "I never said that" when audio exists. Cloned voices make outrageous statements, then attack critics. Documented across 4+ Keemstar incidents (Lynx/former employee April 2025, Brantley/fiancée, Sweet Tea/LCU host, 1buffweeb/ex-employee).
+3. **DARVO (alleged, not documented):** The dossier contains four alleged incidents involving Lynx/former employee (April 2025), Brantley/fiancée, Sweet Tea/LCU host, and 1buffweeb/ex-employee. It contains no posts, records, filings, or reporting for these allegations. Voice cloning is presented as a conceptual enabler of DARVO-style tactics, not as evidence that it was used. These are serious allegations requiring independent sourcing and legal review; do not treat them as established fact.
 
-4. **RVC Models Public:** RVC (Retrieval-Based Voice Conversion) models publicly available on Hugging Face: CappyAdams/lolcow-rvc-model-dump — trained on lolcow YouTuber audio for AI covers and voice generation.
+4. **RVC Models Public:** RVC (Retrieval-Based Voice Conversion) model assets are publicly available on Hugging Face: CappyAdams/lolcow-rvc-model-dump. The repo exists and its README is public; how or whether it was used is not established.
 
-5. **Technical Extraction:** Data extracted from ./lolcow_osint.db (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated December 15, 2026). SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce.
+5. **Technical extraction:** Data extracted from ./lolcow_osint.db (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated December 15, 2026). SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce. The database is a local snapshot and is not included in the public repository.
 
-**WHY THIS MATTERS:**
+**WHY THIS MATTERS (possible effects, not proven intent):**
 
-This isn't just a tech demo — the voice cloning system serves as strategic infrastructure in the Keemstar/lolcow live ecosystem, enabling:
-- Revenue protection (maintain 50% split while minimizing host costs)
-- Host control (replace demanding hosts with AI)
-- Narrative management (DARVO amplification)
-- Content automation (keep shows running without dependent hosts)
+This isn't just a tech demo: the system could serve as strategic infrastructure in the Keemstar/lolcow live ecosystem. The dossier establishes the capability and its integration, not the motive. Possible effects include:
+- Revenue protection (if a 50% split exists and is unchanged; that split is unverified)
+- Host control (replacing hosts with AI could reduce bargaining power; not measured)
+- Narrative management (fabricated audio could amplify DARVO-style tactics; conceptual)
+- Content automation (could keep shows running between host departures; unverified)
 
 **SUGGESTED ANGLES:**
 
-- **Platform Accountability:** How does ElevenLabs' TOS address unauthorized voice cloning in platform backends?
-- **AI Ethics:** What are the implications of RVC models trained on content creator audio without explicit consent?
-- **Creator Rights:** How does this affect host contracts and compensation structures in multi-host media platforms?
-- **Manipulation Tactics:** How does voice cloning amplify existing DARVO patterns in online creator dynamics?
-- **Financial Transparency:** What disclosure should platforms provide about AI-generated content and revenue split structures?
+- **Platform Accountability:** How does ElevenLabs' TOS address voice cloning in platform backends?
+- **AI Ethics:** What are the implications of RVC models built from creator audio?
+- **Creator Rights:** How do host contracts and compensation structures work on multi-host platforms?
+- **Manipulation Tactics:** How could fabricated audio amplify DARVO patterns in online creator dynamics?
+- **Financial Transparency:** What disclosure should platforms provide about AI-generated content and revenue-split structures?
 
 **INVESTIGATION CONDUCTED BY:** Hermes Agent (using open-source tools on publicly available database files)
 
@@ -41,7 +41,7 @@ This isn't just a tech demo — the voice cloning system serves as strategic inf
 
 **DEADLINE:** This information is time-sensitive given ongoing host contract negotiations and platform policy reviews.
 
-**VERIFICATION:** All data is extracted from the platform's own Supabase-backed SQLite database. Screenshots, query outputs, and database schemas available upon request.
+**VERIFICATION:** Client-side inventory is verified against live bundles and a local asset dump. The local database is not included in the public repository. Screenshots, query outputs, and database schemas are available upon request.
 
 **BIO:** The investigation team has been researching lolcow.co/platform infrastructure since June 2026, focusing on backend systems, financial structures, and content manipulation tactics.
 
@@ -57,7 +57,7 @@ Platform Infrastructure Research
 
 ---
 
-**P.S.** Full investigation report (13,784 words, Markdown format) available at: ./voice_cloning_infrastructure_report.md. Database extract, query outputs, and infrastructure diagrams included.
+**P.S.** Full investigation report (Markdown) available at: ./voice_cloning_infrastructure_report.md. Database extract, query outputs, and infrastructure diagrams are available upon request.
 
 ---
 

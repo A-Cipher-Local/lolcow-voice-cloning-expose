@@ -20,6 +20,12 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 - Discord RPC command integration
 - Full admin management routes
 
+### Evidence status at a glance
+
+- **Verified client-side:** the 157-asset inventory in `scripts/supa_dump.txt`; the voice-related subset (5 edge functions + 3 RPCs, 6 tables, 1 storage bucket, 3 Discord RPC commands, 5 admin routes); the Hugging Face model dump's existence and README wording; and the admin-UI consent/token/token-URL behavior recorded in `technical_verification.md`.
+- **Not established:** server-side edge-function logic; whether queued jobs reach ElevenLabs; actual cloned voices in broadcasts; the 50% revenue split; host payout/headcount changes; and the four DARVO incidents. These are marked unsourced, alleged, or inference below.
+- **Source discipline:** this report does not treat a community quote, an alleged incident, or a causal inference as a verified fact. Where a claim is weaker than the inventory, it says so.
+
 ---
 
 ## **📊 INFRASTRUCTURE OVERVIEW**
@@ -122,6 +128,8 @@ Verified 2026-12-26: the repo resolves via the Hugging Face API (audio-to-audio;
 | **Tommy C** | ~~25%~~ | Fired; shares bought out; later returned |
 | **Other hosts** | Varying | "More than half of current cast are no longer lolcows but just random people" |
 
+**Status:** every share in this table is an unsourced community claim or quote. No contracts, payout records, or payment data are in the dossier; the table is a claim map, not a financial disclosure.
+
 **Key Financial Points:**
 - "Keemstar gets 50% of the show" (quoted from community threads; no links or dates archived in this dossier)
 - "Richard's marriage is literally being sacrificed for YouTube ad revenue, split between Keem's 50% and the two-way cut"
@@ -130,17 +138,20 @@ Verified 2026-12-26: the repo resolves via the Hugging Face API (audio-to-audio;
 - "The show has turned into a plea for money to perform silly stunts"
 - "One of their primary publicity sources (which they benefited from) was removed"
 
-**Voice Cloning Financial Impact:**
-- **Reduced host payouts** — AI voices don't demand salary increases
-- **Maintain 50% split** — Fewer human hosts = more profit for Keemstar
-- **Content continuity** — Keep show running without paying departing hosts
-- **Eliminate leverage** — No human host to threaten with exposure/leaks
+**Voice Cloning Financial Impact (inference — not established by client-side evidence):**
+
+The tool's existence is compatible with the following business effects, but the dossier contains no payout, contract, headcount, or revenue data to confirm them:
+
+- **Lower host payouts** — If AI clones replace human hosts, salary or payout pressure could fall; this is not measured.
+- **Preserving a 50% split** — A fixed split would survive host replacement only if the split is actually 50%; that structure is unsourced. The "fewer humans" outcome is also unmeasured.
+- **Content continuity** — Replacing hosts could keep a show running between departures; unverified.
+- **Reduced host leverage** — Removing human hosts could reduce their bargaining power; unverified.
 
 ---
 
 ## **📊 DARVO TACTICS ENABLEMENT**
 
-Voice cloning enables enhanced DARVO (Deny, Attack, Reverse Victim and Offender) tactics:
+Voice cloning could amplify DARVO (Deny, Attack, Reverse Victim and Offender) tactics. That is a conceptual framework, not evidence that cloning was used in any incident:
 
 | **DARVO Stage** | **Voice Cloning Application** |
 |-----------------|------------------------------|
@@ -277,14 +288,14 @@ Create and share the `voice_cloning_infrastructure_report.md` file with:
 
 ## **📊 CONCLUSION**
 
-The lolcow.co platform operates a **sophisticated voice cloning infrastructure** that integrates ElevenLabs technology across its entire backend. This system serves multiple motives:
+The lolcow.co platform operates a **sophisticated voice cloning infrastructure** that integrates ElevenLabs technology across its client-visible backend. That infrastructure is compatible with several possible motives, but intent is not established:
 
-- **Financial:** Keep the 50% revenue split while minimizing host payouts
-- **Operational:** Keep LCU/Live running without dependent, demanding hosts
-- **Power/Control:** Enable DARVO tactics, narrative management, host silencing
-- **Cultural:** Fit the "lolcow" entertainment model of "milking" targets
+- **Financial (possible):** keep a 50% revenue split while minimizing host payouts — the split and payout changes are unverified.
+- **Operational (possible):** keep LCU/Live running without dependent hosts — not measured.
+- **Power/Control (possible):** DARVO-style narrative management and host silencing — conceptual, not evidenced for any incident.
+- **Cultural (possible):** fit the "lolcow" entertainment model of "milking" targets — interpretive.
 
-**The voice cloning isn't just a tech demo — it's a strategic component of the Keemstar/lolcow live financial and power ecosystem.**
+**The voice cloning is not just a tech demo — it is a significant piece of platform infrastructure.** Whether it is a deliberate strategic component of the Keemstar/lolcow live financial and power ecosystem is an inference, not a finding: the client-side evidence establishes the capability and its integration, not the intent.
 
 **All data extracted from** `./lolcow_osint.db` (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15).
 
