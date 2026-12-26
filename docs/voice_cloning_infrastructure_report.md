@@ -123,7 +123,7 @@ Verified 2026-12-26: the repo resolves via the Hugging Face API (audio-to-audio;
 | **Other hosts** | Varying | "More than half of current cast are no longer lolcows but just random people" |
 
 **Key Financial Points:**
-- "Keemstar gets 50% of the show" (confirmed across multiple Reddit threads)
+- "Keemstar gets 50% of the show" (quoted from community threads; no links or dates archived in this dossier)
 - "Richard's marriage is literally being sacrificed for YouTube ad revenue, split between Keem's 50% and the two-way cut"
 - "Keem monetizing Wings divorce has gotta be the saddest part of the redemption arc"
 - "Keemstar originally launched the Lolcow live stream, intending for DSP, Wings of Redemption, and Boogie2988 to profit from their hate"
@@ -148,7 +148,7 @@ Voice cloning enables enhanced DARVO (Deny, Attack, Reverse Victim and Offender)
 | **2. ATTACK** | Use cloned voice to make outrageous statements, then attack critics |
 | **3. REVERSE VICTIM/OFFENDER** | Cloned voice claims victim status, original host attacked |
 
-**Documented Keemstar DARVO Incidents:**
+**Alleged Keemstar DARVO Incidents (not documented in this dossier):**
 - **Lynx / Former Employee (April 2025):** Denied flirtatious calls; attacked her stability; reversed as "abusive"
 - **Brantley (Fiancée):** Denied knowledge; attacked critics; reversed as "witch hunt victim"
 - **Sweet Tea (LCU Host):** Denied awareness; attacked her credibility; reversed as "unfair targeting"

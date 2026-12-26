@@ -5,6 +5,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 ## Included Files
 - `docs/voice_cloning_infrastructure_report.md` — Primary investigation write-up (updated baseline).
 - `docs/technical_verification.md` — Live client-code verification of the voice-cloning surface (2026-12-26).
+- `docs/claim_ledger.md` — Evidence-status ledger for non-technical claims, financial quotes, and DARVO allegations (2026-12-26).
 - `docs/lolcow_remediation_checklist.md` — Remediation notes.
 - `docs/media_outreach_email.txt` — Draft outreach pitch.
 - `docs/one_liner_summary.txt` — Short summary draft.
