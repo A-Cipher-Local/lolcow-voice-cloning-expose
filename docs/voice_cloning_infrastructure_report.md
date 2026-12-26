@@ -44,11 +44,11 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 | **Table** | **Fields** | **Purpose** |
 |-----------|-----------|-------------|
-| `host_voices` | `elevenlabs_voice_id`, `name`, `source_vod_url`, `stability/similarity defaults` | Stores cloned ElevenLabs host voice profiles |
+| `host_voices` | `host_discord_id`, `elevenlabs_voice_id`, `elevenlabs_voice_name`, `source_vod_url`, `source_clip_duration_seconds`, `default_stability`, `default_similarity_boost`, `default_style`, `default_use_speaker_boost`, `is_active`, `settings` | Stores cloned ElevenLabs host voice profiles |
 | `voice_clone_jobs` | `queued → downloading → extracting → uploading_to_elevenlabs → complete` | Full tracking of clone job lifecycle |
-| `vod_audio_prep_jobs` | `yt-dlp prep jobs`, `transcript_status`, `suggested_clips` | YouTube VOD audio preparation |
-| `host_source_channels` | `p_host_discord_id`, `p_youtube_channel_id_text`, `p_channel_name`, `p_is_primary` | YouTube source channels per host |
-| `tts_overlay_tokens` | Per-show/host TTS overlay authentication tokens | Live stream TTS authentication |
+| `vod_audio_prep_jobs` | `youtube_video_id`, `status`, `storage_path`, `duration_seconds`, `transcript_status`, `suggested_clips`, `transcript_failure_reason` | YouTube VOD audio preparation |
+| `host_source_channels` | table: `youtube_channel_id`, `is_primary`, `notes`; RPC args: `p_host_discord_id`, `p_youtube_channel_id_text`, `p_channel_name`, `p_is_primary` | YouTube source channels per host |
+| `tts_overlay_tokens` | Per-show/host tokens; minted via `tts-mint-token` with `{showId, role}` and returned as an overlay URL | Live stream TTS authentication |
 | `tts_show_config` | Per-show TTS voice, rate, and overlay configuration | Show-specific TTS settings |
 | `vod-audio-cache` | Supabase Storage bucket | Cached yt-dlp VOD audio (3600s signed URL TTL) |
 

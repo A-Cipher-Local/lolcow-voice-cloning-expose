@@ -4,6 +4,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 
 ## Included Files
 - `docs/voice_cloning_infrastructure_report.md` — Primary investigation write-up (updated baseline).
+- `docs/technical_verification.md` — Live client-code verification of the voice-cloning surface (2026-12-26).
 - `docs/lolcow_remediation_checklist.md` — Remediation notes.
 - `docs/media_outreach_email.txt` — Draft outreach pitch.
 - `docs/one_liner_summary.txt` — Short summary draft.
@@ -15,4 +16,4 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 ## Evidence & Scope Caveats
 - **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.
 - **Count reconciliation:** Counts were checked against `scripts/supa_dump.txt` (157 assets: 28 edge functions, 47 RPCs, 79 tables, 3 storage buckets). `voice_tts` holds 15 assets (5 edge functions, 3 RPCs, 6 tables, 1 bucket). The public drafts use "8 voice-cloning endpoints" (5 edge functions + 3 RPCs), "6 tables + 1 bucket", and 3 host-source Discord RPC commands.
-- **Unverified claims:** Revenue-split quotes, intent/DARVO interpretations, and subsystem totals in the social/outreach drafts reflect draft commentary rather than independently audited proof inside this repo.
+- **Unverified claims:** Revenue-split quotes, intent/DARVO interpretations, and the "50% while paying fewer humans" narrative remain draft commentary rather than audited proof. The technical endpoint/table/bucket inventory was verified against live client bundles on 2026-12-26; server-side edge-function behavior is not public.
