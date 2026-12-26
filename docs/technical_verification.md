@@ -43,6 +43,7 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 3. **`recalculate_vod_revenue` is a SuperChat revenue operation**, not a voice-cloning operation; it returns `updated_events` and `total_usd`.
 4. **`obs-trending-feed` is a 120-second polling endpoint** for the OBS overlay.
 5. **There is a consent affirmation flow, but the host does not sign in the UI.** `AdminVoiceCloningHost-BxPXTdoH.js` has a "Confirm consent before cloning" modal: it states that ElevenLabs ToS require explicit consent, shows the host, clip timestamps/durations, total duration, and source URL, provides an optional notes field (max 1,000 characters, placeholder "signed agreement on file, dated 2026-05-03"), and requires a checkbox: "I affirm consent has been obtained from this host per the ElevenLabs Voice Cloning Terms of Service." It records the affirming admin's email and timestamp, submits `consent_notes`, and receives a `consent_log_id`; the job status page displays "Consent log: {id}". The system therefore logs an admin attestation, not a host-signed document.
+6. **One token-admin path is broken client-side.** The DELETE branch of `admin-manage-manual-token` builds `undefined/functions/v1/admin-manage-manual-token?user_id=...`, so revocation would target an invalid host. This is the separate Discord account-link token system, not TTS. It matches remediation checklist Finding #1.
 
 ## What this does not establish
 
