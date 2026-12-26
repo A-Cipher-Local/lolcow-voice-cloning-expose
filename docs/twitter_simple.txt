@@ -13,7 +13,7 @@
 
 5/ REAL-WORLD IMPACT: Documented across 4+ Keemstar controversies. Hosts fired, smeared, financially devastated. "Richard's marriage is literally being sacrificed for YouTube ad revenue."
 
-6/ THE TECH: ElevenLabs + RVC models on Hugging Face. Complete backend system with 8 edge functions, 7 database tables, Discord commands, admin routes.
+6/ THE TECH: ElevenLabs + RVC models on Hugging Face. Complete backend system with 8 voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, and 3 Discord commands, plus admin routes.
 
 7/ WHAT YOU CAN DO: Report ElevenLabs TOS violations. Report Hugging Face RVC models trained on individuals without consent. Share this investigation.
 

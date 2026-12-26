@@ -8,11 +8,11 @@ Hey everyone. I've been investigating the lolcow.co platform's backend infrastru
 
 **WHAT WAS FOUND:**
 
-🔸 8 edge functions for complete cloning workflow
+🔸 8 voice-cloning endpoints (5 edge functions + 3 RPCs) for the complete cloning workflow
 - enqueue-voice-clone-job, voice-clone-tts-test, add/delete_host_source_channel
 - set_host_source_channel_primary, enqueue-vod-audio-prep, tts-mint-token, obs-trending-feed
 
-🔸 7 database tables storing voice clone data
+🔸 6 database tables + 1 storage bucket for voice clone data
 - host_voices (ElevenLabs voice IDs, names, source VOD URLs, stability/similarity defaults)
 - voice_clone_jobs (full lifecycle: queued→downloading→extracting→uploading→complete)
 - vod_audio_prep_jobs (yt-dlp prep, transcript status, suggested clips)
@@ -20,7 +20,7 @@ Hey everyone. I've been investigating the lolcow.co platform's backend infrastru
 - tts_overlay_tokens (TTS overlay authentication tokens)
 - tts_show_config (per-show TTS voice, rate, overlay configuration)
 
-🔸 4 Discord RPC commands for host source channel management
+🔸 3 Discord RPC commands for host source channel management
 🔸 5 admin routes (all auth_guarded) for full system management
 🔸 1 storage bucket (vod-audio-cache) with 3600s signed URL TTL for VOD audio
 🔹 RVC models publicly available on Hugging Face: CappyAdams/lolcow-rvc-model-dump

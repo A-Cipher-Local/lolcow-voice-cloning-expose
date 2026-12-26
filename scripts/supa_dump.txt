@@ -1,0 +1,157 @@
+1|storage_bucket|vod-audio-cache|useVoiceCloning-Bx9LFoG2.js|Verified Supabase Storage bucket via .storage.from('vod-audio-cache').createSignedUrl() (default 3600s TTL)|voice_tts
+2|storage_bucket|host-announcement-images|AdminAnnouncements-Db7koix9.js|Verified Supabase Storage bucket via .storage.from('host-announcement-images').upload() and .getPublicUrl()|shows_payroll
+3|storage_bucket|story-media|useStories-1GF8P4f_.js|Verified Supabase Storage bucket via .storage.from('story-media').upload() and .getPublicUrl()|moderation_core
+4|edge_function|enqueue-vod-audio-prep|useVoiceCloning-Bx9LFoG2.js|Queues YouTube VOD download and transcript clip extraction|voice_tts
+5|edge_function|voice-clone-tts-test|useVoiceCloning-Bx9LFoG2.js|Tests cloned ElevenLabs host voice synthesis|voice_tts
+6|edge_function|tts-mint-token|ttsTokenService-BoS_lLnI.js|ttsTokenService-BoS_lLnI.js - Mints TTS overlay URLs via {showId, role}; pairs with tts_overlay_tokens list/revoke|voice_tts
+7|edge_function|sync-shopify-products|AdminShopifySync-DTvcPS_g.js|Syncs Shopify catalog to Supabase|merch_shop
+8|edge_function|merch-generate|AdminMerchDesigner-CNxjcIyd.js|Generates merch concepts with brand safety filter|merch_shop
+9|rpc|delete_host_source_channel|useVoiceCloning-Bx9LFoG2.js|Unlinks YouTube source channel from host|discord_yt
+10|rpc|recalculate_vod_revenue|AdminSuperChats-D_Uhd86X.js|Recalculates SuperChat revenue for a VOD|voice_tts
+11|rpc|compute_alt_detection_links|AdminAltDetection-Cot-WoqA.js|Links user accounts via device fingerprint/IP telemetry|moderation_core
+12|table|host_voices|useVoiceCloning-Bx9LFoG2.js|Stores elevenlabs_voice_id, name, source_vod_url, stability/similarity defaults|voice_tts
+13|table|vod_audio_prep_jobs|useVoiceCloning-Bx9LFoG2.js|Tracks yt-dlp prep jobs, transcript_status, suggested_clips|voice_tts
+14|table|voice_clone_jobs|useVoiceCloning-Bx9LFoG2.js|Tracks queued -> downloading -> extracting -> uploading_to_elevenlabs -> complete|voice_tts
+15|table|user_devices|AdminAltDetection-Cot-WoqA.js|Stores fingerprint, user_agent, ip_address, confidence_score|moderation_core
+16|edge_function|admin-discord-chat|AdminChatViewer-CEaFULRe.js|Admin Discord chat viewer backend|discord_yt
+17|edge_function|customer-discount-codes|AdminCustomerCoupons-BvcpU9fo.js|Manages customer discount codes|merch_shop
+18|edge_function|send-customer-coupon-email|AdminCustomerCoupons-BvcpU9fo.js|Sends customer coupon emails|merch_shop
+19|edge_function|giveaway-discount-codes|AdminGiveawayClaims-Cjpfc5w1.js|Manages giveaway discount codes|merch_shop
+20|edge_function|send-coupon-email|AdminGiveawayClaims-Cjpfc5w1.js|Sends giveaway coupon emails|merch_shop
+21|edge_function|create-host-merch-order|AdminHostMerch-CtoorjKR.js|Creates host merch orders|merch_shop
+22|edge_function|host-merch-products|AdminHostMerch-CtoorjKR.js|Lists host merch products|merch_shop
+23|edge_function|admin-manage-manual-token|AdminUsers-EplhYR4X.js|Manages manual admin tokens|infra_ops
+24|edge_function|sync-all-discord-users|AdminUsers-EplhYR4X.js|Bulk syncs Discord user records|discord_yt
+25|edge_function|sync-discord-user|AdminUsers-EplhYR4X.js|Syncs individual Discord user record|discord_yt
+26|edge_function|manage-youtube-api-keys|AdminYouTubeApiKeys-CqH5pQfa.js|Manages YouTube Data API keys|discord_yt
+27|edge_function|lcx-daily-login|Barn-DtY0T0GU.js|LCX daily login reward/check-in|lcx
+28|edge_function|obs-trending-feed|OBSTrendingOverlay--bbaLbRD.js|Feeds trending overlay & ticker data|voice_tts
+29|edge_function|verify-youtube|Profile-lbH2k9p7.js|Verifies user YouTube channel ownership|discord_yt
+30|edge_function|get-discord-stats|Shop-BQGzU1b5.js|Fetches Discord server stats for shop|discord_yt
+31|edge_function|sync-election-candidates|YouTubeLinkTest-CVfJoLnb.js|Syncs election candidate data|moderation_core
+32|edge_function|get-client-ip|YouTubeLinkTest-CVfJoLnb.js|Returns client IP address|infra_ops
+33|edge_function|enqueue-voice-clone-job|useVoiceCloning-Bx9LFoG2.js|Queues ElevenLabs voice clone training job|voice_tts
+34|rpc|get_dashboard_stats|AdminDashboard-BtqA-RW-.js|Admin dashboard aggregate statistics|infra_ops
+35|rpc|get_guild_member_report|AdminGuildReport-T9zCB5GX.js|Discord guild membership report|discord_yt
+36|rpc|get_channel_membership_breakdown_public|AdminScrapeStatus-d4HfS0_A.js|Public YouTube channel membership breakdown|discord_yt
+37|rpc|reset_youtube_api_key_quotas|AdminYouTubeApiKeys-CqH5pQfa.js|Resets YouTube API key quota tracking|discord_yt
+38|rpc|crossing_entitled_cosmetics|Crossing-Bm-xSwqv.js|Entitled cosmetics for Crossing mini-game|moderation_core
+39|rpc|get_public_story_activity|DirtSheet-_EZLedhH.js|Public story activity feed|moderation_core
+40|rpc|can_submit_ban_appeal|types-ClFhj42r.js|Checks ban appeal eligibility|moderation_core
+41|rpc|get_banned_guild_ids|types-ClFhj42r.js|Fetches banned Discord guild IDs|discord_yt
+42|rpc|count_unread_announcements|useAnnouncements-6hsF8InI.js|Counts unread host announcements|shows_payroll
+43|rpc|lcx_get_market_summary|useLcxNetWorth-MfQ_HnJX.js|LCX market summary RPC|lcx
+44|rpc|lcx_get_price_changes_24h|useLcxNetWorth-MfQ_HnJX.js|24h LCX price changes RPC|lcx
+45|rpc|get_curator_stories|useStories-1GF8P4f_.js|Fetches curator stories|moderation_core
+46|table|discord_audit_log|AdminAuditLog-D3zWnMm1.js|Discord moderation/audit log|discord_yt
+47|table|banned_discord_guilds|AdminBannedDiscordGuilds-BFwwvxgw.js|Banned Discord guild list|discord_yt
+48|table|banned_channel_attempts|AdminBannedYouTubeChannels-C8Pq_uS8.js|Logged attempts by banned YT channels|moderation_core
+49|table|banned_youtube_channels|AdminBannedYouTubeChannels-C8Pq_uS8.js|Banned YouTube channel list|discord_yt
+50|table|customer_coupons|AdminCustomerCoupons-BvcpU9fo.js|Customer coupon records|merch_shop
+51|table|discord_oauth_token_status|AdminDashboard-BtqA-RW-.js|Discord OAuth token health/status|discord_yt
+52|table|profiles|AdminDashboard-BtqA-RW-.js|User profile records|moderation_core
+53|table|shows|Index-CP85beYX.js|Show definitions and metadata|shows_payroll
+54|table|youtube_api_keys|AdminYouTubeApiKeys-CqH5pQfa.js|YouTube Data API keys|discord_yt
+55|table|youtube_channels|AdminDashboard-BtqA-RW-.js|Tracked YouTube channels|discord_yt
+56|table|host_bios|AdminHostAvailability-ZDlTqauZ.js|Host biography data|shows_payroll
+57|table|admin_activity_log|AdminLayout-C1LI6IBQ.js|Admin action audit log|moderation_core
+58|table|merch_expenses|AdminMerchProfit-DVxtLHb-.js|Merch expense entries|merch_shop
+59|table|merch_manual_costs|AdminMerchProfit-DVxtLHb-.js|Manual merch cost adjustments|merch_shop
+60|table|merch_order_lines|AdminMerchProfit-DVxtLHb-.js|Merch order line items|merch_shop
+61|table|merch_orders|AdminMerchProfit-DVxtLHb-.js|Merch orders|merch_shop
+62|table|merch_profit_access|AdminMerchProfit-DVxtLHb-.js|Merch profit report access permissions|merch_shop
+63|table|menu_items|AdminNavigation-DNzIo4G6.js|Navigation menu configuration|infra_ops
+64|table|payroll_access|AdminPayroll-BYHYQO-v.js|Payroll view access permissions|shows_payroll
+65|table|payroll_overrides|AdminPayroll-BYHYQO-v.js|Manual payroll overrides|shows_payroll
+66|table|payroll_show_overrides|AdminPayroll-BYHYQO-v.js|Per-show payroll overrides|shows_payroll
+67|table|show_host_changes|AdminPayroll-BYHYQO-v.js|Host assignment history per show|shows_payroll
+68|table|show_hosts|AdminPayroll-BYHYQO-v.js|Show-to-host mappings|shows_payroll
+69|table|youtube_revenue|AdminPayroll-BYHYQO-v.js|YouTube revenue records|discord_yt
+70|table|youtube_revenue_history|AdminPayroll-BYHYQO-v.js|Historical YouTube revenue|discord_yt
+71|table|youtube_revenue_monthly|AdminPayroll-BYHYQO-v.js|Monthly YouTube revenue rollups|discord_yt
+72|table|schedule_builder_boards|AdminScheduleBuilder-BGjUjw2m.js|Schedule builder boards|shows_payroll
+73|table|live_streams|AdminScrapeStatus-d4HfS0_A.js|Live stream tracking records|shows_payroll
+74|table|membership_events|AdminScrapeStatus-d4HfS0_A.js|Channel membership events|shows_payroll
+75|table|superchat_events|AdminScrapeStatus-d4HfS0_A.js|SuperChat events|shows_payroll
+76|table|product_freshness_report|AdminShopifySync-DTvcPS_g.js|Shopify sync freshness report|merch_shop
+77|table|shopify_products|AdminShopifySync-DTvcPS_g.js|Synced Shopify products|merch_shop
+78|table|sync_logs|AdminShopifySync-DTvcPS_g.js|Catalog/sync job logs|infra_ops
+79|table|superchat_scan_queue|AdminSuperChats-D_Uhd86X.js|SuperChat ingestion queue|shows_payroll
+80|table|youtube_connections|AdminSuperChats-D_Uhd86X.js|Linked user YouTube accounts|discord_yt
+81|table|youtube_memberships|AdminSuperChats-D_Uhd86X.js|Member status records|discord_yt
+82|table|trending_poll_results|AdminTrendingPolls-B3ve_fkS.js|Trending poll results|moderation_core
+83|table|trending_polls|AdminTrendingPolls-B3ve_fkS.js|Trending poll definitions|moderation_core
+84|table|discord_connections|AdminUsers-EplhYR4X.js|Linked Discord accounts|discord_yt
+85|table|discord_guilds|AdminUsers-EplhYR4X.js|Tracked Discord guilds|discord_yt
+86|table|discord_sync_jobs_recent|AdminUsers-EplhYR4X.js|Recent Discord sync jobs|discord_yt
+87|table|profiles_with_guild_info|AdminUsers-EplhYR4X.js|Profiles joined with guild info|moderation_core
+88|table|story_curators|AdminUsers-EplhYR4X.js|Story curator assignments|moderation_core
+89|table|story_curators_discord|AdminUsers-EplhYR4X.js|Discord-linked story curators|discord_yt
+90|table|user_roles|AdminUsers-EplhYR4X.js|User role assignments|moderation_core
+91|table|youtube_api_key_stats|AdminYouTubeApiKeys-CqH5pQfa.js|Per-key YouTube API usage stats|discord_yt
+92|table|pet_items|Barn-DtY0T0GU.js|Barn / pet items|moderation_core
+93|table|crossing_achievements|Crossing-Bm-xSwqv.js|Crossing mini-game achievements|moderation_core
+94|table|crossing_scores|Crossing-Bm-xSwqv.js|Crossing mini-game scores|moderation_core
+95|table|lcx_members|LcxTrader-DOYhh93M.js|LCX trading members|lcx
+96|table|lcx_positions|LcxTrader-DOYhh93M.js|LCX member positions|lcx
+97|table|lcx_stock_state|LcxTrader-DOYhh93M.js|LCX stock/ticker state|lcx
+98|table|host_announcement_reads|Lounge-DcJQTmie.js|Read receipts for host announcements|shows_payroll
+99|table|election_candidates|YouTubeLinkTest-CVfJoLnb.js|Election candidates|moderation_core
+100|table|election_votes|YouTubeLinkTest-CVfJoLnb.js|Election votes|moderation_core
+101|table|schedule_builder_shares|scheduleShareService-j46W_Gpz.js|Shared schedule builder links|shows_payroll
+102|table|collection_products|shopifyStorefrontService-Be6Nw7WF.js|Shopify collection-product links|merch_shop
+103|table|shopify_collections|shopifyStorefrontService-Be6Nw7WF.js|Shopify collections|merch_shop
+104|table|host_availability_slots|timezone-Bf1BayO3.js|Host availability time slots|shows_payroll
+105|table|host_announcements|useAnnouncements-6hsF8InI.js|Host announcements|shows_payroll
+106|table|giveaway_claims|useGiveawayClaims-BjUXV-qn.js|Giveaway claim records|merch_shop
+107|table|host_merch_submissions|useHostMerchSubmissions-81B-jSNS.js|Host merch submissions|merch_shop
+108|table|support_tickets|useImpersonationAwareData-DS1s_jDb.js|Support tickets|moderation_core
+109|table|lcx_etf_holdings|useLcxNetWorth-MfQ_HnJX.js|LCX ETF underlying holdings|lcx
+110|table|lcx_etf_positions|useLcxNetWorth-MfQ_HnJX.js|LCX member ETF positions|lcx
+111|table|lcx_etfs|useLcxNetWorth-MfQ_HnJX.js|LCX ETF definitions|lcx
+112|table|lcx_trades|useLcxNetWorth-MfQ_HnJX.js|LCX trade history|lcx
+113|table|lcx_triggers|useLcxNetWorth-MfQ_HnJX.js|LCX trade triggers|lcx
+114|table|lcx_watchlists|useLcxNetWorth-MfQ_HnJX.js|LCX user watchlists|lcx
+115|table|stories|useStories-1GF8P4f_.js|Story entries|moderation_core
+116|rpc|replace_host_availability_slot|timezone-Bf1BayO3.js|Replaces host availability slots ({day_of_week, hour}) by discord_id|shows_payroll
+117|rpc|lcx_get_leaderboard|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX leaderboard (p_limit)|lcx
+118|rpc|lcx_get_price_history|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX price history (p_user_id, p_hours)|lcx
+119|rpc|lcx_get_browse_stocks|useLcxNetWorth-MfQ_HnJX.js|Browses LCX stocks (p_limit, p_offset, p_sort, p_search)|lcx
+120|rpc|lcx_quote_trade|useLcxNetWorth-MfQ_HnJX.js|Quotes LCX trade (p_stock_user_id, p_side, p_shares)|lcx
+121|rpc|lcx_get_stock_meta|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX stock metadata (p_stock_user_id)|lcx
+122|rpc|lcx_get_user_achievements|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX user achievements (p_user_id)|lcx
+123|rpc|lcx_compute_etf_price|useLcxNetWorth-MfQ_HnJX.js|Computes ETF NAV/price (p_etf_id)|lcx
+124|rpc|lcx_etf_components_resolved|useLcxNetWorth-MfQ_HnJX.js|Resolves ETF component members (p_etf_id)|lcx
+125|table|host_source_channels|useVoiceCloning-Bx9LFoG2.js|Source channels configured per host for voice/VOD prep|voice_tts
+126|rpc|add_host_source_channel|useVoiceCloning-Bx9LFoG2.js|Adds source channel (p_host_discord_id, p_youtube_channel_id_text)|voice_tts
+127|rpc|set_host_source_channel_primary|useVoiceCloning-Bx9LFoG2.js|Sets primary host source channel (p_host_discord_id, p_youtube_channel_id)|voice_tts
+128|rpc|get_users_by_fingerprint|AdminUsers-EplhYR4X.js|Looks up users sharing a device fingerprint (p_fingerprint)|discord_yt
+129|rpc|get_guilds_for_user|AdminUsers-EplhYR4X.js|Fetches Discord guilds for a user UUID (user_uuid)|discord_yt
+130|rpc|bump_schedule_share_view|scheduleShareService-j46W_Gpz.js|Increments view counter on a shared schedule link|shows_payroll
+131|rpc|create_schedule_share|scheduleShareService-j46W_Gpz.js|Creates a shareable schedule link/record|shows_payroll
+132|rpc|publish_live_schedule|scheduleShareService-j46W_Gpz.js|Publishes live schedule state|shows_payroll
+133|rpc|replace_host_availability_slots|timezone-Bf1BayO3.js|Batch replaces host availability slots|shows_payroll
+134|rpc|lcx_casino_get_leaderboards|casino-lobby-D6-PXazF.js|Fetches LCX casino leaderboards|lcx
+135|rpc|lcx_check_trade_eligibility|useLcxTrader-BVQnawCz.js|Checks LCX trade eligibility for user/order|lcx
+136|rpc|lcx_get_portfolio|useLcxTrader-BVQnawCz.js|Fetches LCX trader portfolio positions/state|lcx
+137|rpc|reply_to_ban_appeal|types-ClFhj42r.js|Submits admin/moderator reply to a ban appeal|moderation_core
+138|rpc|reorder_stories|useStories-1GF8P4f_.js|Reorders story items|moderation_core
+139|rpc|submit_votes_atomic|YouTubeLinkTest-CVfJoLnb.js|Atomically submits election/poll votes|moderation_core
+140|rpc|pet_reset|Barn-DtY0T0GU.js|Resets pet state/items in Barn|moderation_core
+141|rpc|submit_crossing_score|Crossing-Bm-xSwqv.js|Submits Crossing mini-game score|moderation_core
+142|rpc|get_newest_drops|AdminShopifySync-DTvcPS_g.js|Fetches newest merch/Shopify drops|merch_shop
+143|rpc|search_all_guilds|AdminGuildSearch-CVcLI5V0.js|Searches across indexed Discord guilds|discord_yt
+144|table|giveaway_discount_codes|AdminGiveawayClaims-Cjpfc5w1.js|Tracks issued giveaway discount codes and redemption metadata|merch_shop
+145|table|tts_overlay_tokens|ttsTokenService-BoS_lLnI.js|Stores per-show/host TTS overlay authentication tokens|voice_tts
+146|table|tts_show_config|AdminTtsShow-sXAK19hc.js|Per-show TTS voice, rate, and overlay configuration|voice_tts
+147|table|announcements|index-DpxFxTyJ.js|Discovered via .from('announcements') across 141 cached chunks|moderation_core
+151|rpc|assign_admin_role|index-DpxFxTyJ.js|Discovered via .rpc('assign_admin_role') role management RPC|moderation_core
+152|rpc|remove_admin_role|index-DpxFxTyJ.js|Discovered via .rpc('remove_admin_role') role management RPC|moderation_core
+153|rpc|has_role|index-DpxFxTyJ.js|Discovered via .rpc('has_role') authorization check RPC|moderation_core
+154|rpc|is_curator|index-DpxFxTyJ.js|Discovered via .rpc('is_curator') authorization check RPC|moderation_core
+155|rpc|is_host|index-DpxFxTyJ.js|Discovered via .rpc('is_host') authorization check RPC|moderation_core
+156|edge_function|refresh-curator-access|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/refresh-curator-access|moderation_core
+157|edge_function|shopify-storefront|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/shopify-storefront|merch_shop
+158|edge_function|store-discord-oauth-tokens|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/store-discord-oauth-tokens|discord_yt
+159|edge_function|sync-show-hosts|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/sync-show-hosts|discord_yt
+160|edge_function|upsert-device|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/upsert-device|infra_ops

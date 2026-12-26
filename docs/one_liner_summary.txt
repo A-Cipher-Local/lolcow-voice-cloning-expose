@@ -1,6 +1,6 @@
 LOLCow Voice Cloning: One Simple Sentence
 
-"Keemstar's lolcow.co platform uses ElevenLabs AI to clone host voices, maintain a 50% revenue share while paying fewer humans, and enable DARVO gaslighting via fabricated audio — all baked into the platform's Supabase backend infrastructure (8 edge functions, 7 database tables, 5 admin routes, 4 Discord RPC commands)."
+"Keemstar's lolcow.co platform uses ElevenLabs AI to clone host voices, maintain a 50% revenue share while paying fewer humans, and enable DARVO gaslighting via fabricated audio — all baked into the platform's Supabase backend infrastructure (8 voice-cloning endpoints: 5 edge functions + 3 RPCs, 6 database tables + 1 storage bucket, 5 admin routes, 3 Discord RPC commands)."
 
 SHARE THIS SENTENCE EVERYWHERE:
 #lolcow #Keemstar #VoiceCloning #AI #DARVO #YouTubeDrama

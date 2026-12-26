@@ -65,7 +65,7 @@ STEP 10: ONGOING MONITORING
 • "lolcow.co has a full voice cloning backend using ElevenLabs"
 • "Keemstar keeps 50% revenue share while voice cloning replaces hosts"
 • "Voice cloning enables DARVO: 'I never said that' when audio exists"
-• "8 edge functions, 7 DB tables, 5 admin routes = complete control system"
+• "8 voice-cloning endpoints (5 edge functions + 3 RPCs), 6 DB tables + 1 storage bucket, 5 admin routes = complete control system"
 • "RVC models on Hugging Face: CappyAdams/lolcow-rvc-model-dump"
 • "Documented across 4+ Keemstar incidents (Lynx, Brantley, Sweet Tea, 1buffweeb)"
 • "Full investigation: ./voice_cloning_infrastructure_report.md"

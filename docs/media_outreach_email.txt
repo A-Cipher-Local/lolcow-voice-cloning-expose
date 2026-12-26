@@ -9,7 +9,7 @@ I'm writing to bring to your attention a significant investigation into the lolc
 
 **KEY FINDINGS:**
 
-1. **Full Infrastructure:** The platform operates 8 edge functions, 7 database tables, 4 Discord RPC commands, and 5 admin routes — all dedicated to voice cloning workflow. This is core platform infrastructure, not a third-party add-on.
+1. **Full Infrastructure:** The platform operates 8 voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, 3 Discord RPC commands, and 5 admin routes — all dedicated to voice cloning workflow. This is core platform infrastructure, not a third-party add-on.
 
 2. **Financial Motivation:** Keemstar maintains the 50% revenue split while minimizing host payouts. Voice cloning enables keeping 50% while paying fewer human hosts. Direct quotes from Reddit analysis: "Keemstar gets 50% of the show," "Richard's marriage is literally being sacrificed for YouTube ad revenue," "The show has turned into a plea for money to perform silly stunts."
 

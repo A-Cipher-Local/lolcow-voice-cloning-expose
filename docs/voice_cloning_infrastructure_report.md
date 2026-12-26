@@ -10,7 +10,7 @@
 
 ## **📋 EXECUTIVE SUMMARY**
 
-The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 documented voice-cloning edge functions (within the 28-function `voice_tts` subsystem), 6 database tables + 1 storage bucket, and 5 admin routes.
+The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 documented voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, and 5 admin routes.
 
 **Key Finding:** The voice cloning system enables:
 - Host voice replication via ElevenLabs
@@ -28,13 +28,13 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 | **Subsystem** | **Asset Count** | **Purpose** |
 |---------------|-----------------|-------------|
-| `voice_tts` | 28 edge functions + 7 tables | Complete voice cloning workflow |
-| `discord_yt` | 11 edge functions + 9 tables | Discord/YouTube integration |
-| `merch_shop` | 8 edge functions + 10 tables | Shopify storefront, merch orders |
-| `lcx` | 4 edge functions + 9 tables | Virtual exchange/trading |
-| `moderation_core` | 5 edge functions + 10 tables | Admin roles, bans, curator access |
-| `streaming_content` | — | Voting, stream tools, story-media |
-| `infra_ops & shows_payroll` | 3 edge functions + 6 tables | IP lookup, device updates, payroll |
+| `voice_tts` | 15 assets: 5 edge functions + 3 RPCs + 6 tables + 1 storage bucket | Complete voice cloning workflow |
+| `discord_yt` | 32 assets: 8 edge functions + 8 RPCs + 16 tables | Discord/YouTube integration |
+| `merch_shop` | 23 assets: 9 edge functions + 1 RPC + 13 tables | Shopify storefront, merch orders |
+| `lcx` | 23 assets: 1 edge function + 13 RPCs + 9 tables | Virtual exchange/trading |
+| `moderation_core` | 35 assets: 2 edge functions + 15 RPCs + 17 tables + 1 storage bucket | Admin roles, bans, curator access |
+| `shows_payroll` | 23 assets: 0 edge functions + 6 RPCs + 16 tables + 1 storage bucket | Shift scheduling, payroll, host availability |
+| `infra_ops` | 6 assets: 3 edge functions + 1 RPC + 2 tables | Infrastructure operations |
 
 ---
 
@@ -52,7 +52,7 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 | `tts_show_config` | Per-show TTS voice, rate, and overlay configuration | Show-specific TTS settings |
 | `vod-audio-cache` | Supabase Storage bucket | Cached yt-dlp VOD audio (3600s signed URL TTL) |
 
-### **2. Edge Functions (8 documented voice-cloning functions)**
+### **2. Voice-Cloning Endpoints (8 documented: 5 edge functions + 3 RPCs)**
 
 | **Function** | **Input** | **Output** | **Purpose** |
 |--------------|-----------|------------|-------------|
@@ -212,8 +212,8 @@ Create and share the `voice_cloning_infrastructure_report.md` file with:
 **Tweet-thread format:**
 1/ 🧵 voice cloning exposed on lolcow.co
 - Full ElevenLabs integration in Supabase backend
-- 8 edge functions for complete workflow
-- 7 database tables storing host voices
+- 8 voice-cloning endpoints (5 edge functions + 3 RPCs) for the complete workflow
+- 6 database tables + 1 storage bucket for host voices
 - Voice clones enable DARVO amplification
 - Financial: Keem keeps 50% while minimizing host payouts
 - RVC models publicly available on Hugging Face

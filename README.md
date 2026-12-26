@@ -14,5 +14,5 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 
 ## Evidence & Scope Caveats
 - **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.
-- **Internal count drift:** Line 31 of `docs/voice_cloning_infrastructure_report.md` still lists `28 edge functions + 7 tables` inside the `voice_tts` row, whereas the executive summary and Section 1 refer to `6 database tables + 1 storage bucket` and `3 documented commands`.
+- **Count reconciliation:** Counts were checked against `scripts/supa_dump.txt` (157 assets: 28 edge functions, 47 RPCs, 79 tables, 3 storage buckets). `voice_tts` holds 15 assets (5 edge functions, 3 RPCs, 6 tables, 1 bucket). The public drafts use "8 voice-cloning endpoints" (5 edge functions + 3 RPCs), "6 tables + 1 bucket", and 3 host-source Discord RPC commands.
 - **Unverified claims:** Revenue-split quotes, intent/DARVO interpretations, and subsystem totals in the social/outreach drafts reflect draft commentary rather than independently audited proof inside this repo.
