@@ -154,7 +154,20 @@ Voice cloning enables enhanced DARVO (Deny, Attack, Reverse Victim and Offender)
 - **Sweet Tea (LCU Host):** Denied awareness; attacked her credibility; reversed as "unfair targeting"
 - **1buffweeb / Ex-Employee:** Denied firing; attacked as "disgruntled"; reversed as "ingratitude"
 
+**Verified video pointers (titles/channels only; they do not verify the allegations):**
+- "Fired Lolcow Live Employee 1BuffWeeb Tries To Interview DSP. Phil Trashes Keemstar" — Doody Streams, `GiCiboRA4Ms`.
+- "Keemstar's Over Lolcow Live, Billy the Fridge is Furious at Keem & One Buff Weeb Rejects the LCU" — Huggy Show, `JmEPt2jYehE`.
+- "NOVA ONLINE IS IN TROUBLE… | Kiwi Farms Goes After His Girlfriend" — 1_ BUFF-weeb, `Ygya755_h8A`.
+
+A search for "Somebody Vs Nobody" returned a different Stank Tank episode (`g2mt57NqDsc`), not the 2026-09-01 video described in prior notes; that reference remains unverified.
+
+**Correction / non-claim:** The allegation that Keemstar's marriage to Brantley was fake for tax purposes is not supported here. A 2018 federal tax-fraud case involved a different James Brantley and is unrelated. Do not present the marriage as a tax scheme.
+
 ---
+
+### **Public footprint**
+
+A public GitHub repo, `A-Cipher-Local/lolcow-voice-cloning-expose` (public; 4 commits; last push 2026-12-21T01:05:07Z; 13 files / 35 KB), contains an earlier snapshot of this report (13,711 bytes). That snapshot still says "confirmed across multiple Reddit threads" and "Documented Keemstar DARVO Incidents," and uses the older subsystem counts. This report supersedes it. If the public repo is used for publication, sync it or add a correction notice; do not leave the older "Documented" wording live.
 
 ## **📊 EXTRACTION METHODOLOGY**
 

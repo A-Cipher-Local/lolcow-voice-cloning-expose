@@ -56,6 +56,8 @@ Status key:
 | 23 | Motives are financial, operational, power/control, and cultural | Conclusion | Inference from the tool's existence and platform context | Inference | Evidence of decisions, incentives, and communications; avoid asserting intent |
 | 24 | Voice cloning is "a strategic component of the Keemstar/lolcow live financial and power ecosystem" | Conclusion | Interpretive synthesis | Inference | Same as #23; the word "strategic" implies intent |
 | 25 | Next step: report ElevenLabs ToS violations | Next steps | No ToS analysis or specific conduct mapped in the dossier | Unverified | Review the current ElevenLabs voice-cloning terms and map specific conduct to them |
+| 26 | The marriage to Brantley was fake for tax purposes / a tax scam | Prior research claims; not in the current report | No direct evidence; a 2018 tax-fraud case involved a different James Brantley and is unrelated | Unsupported | Marriage/tax records, filings, or on-record evidence; do not publish without them |
+| 27 | "Somebody Vs Nobody" (2026-09-01) as a 1buffweeb video | Prior session notes / 1buffweeb section | YouTube search returned a different Stank Tank episode (`g2mt57NqDsc`), not that title/date | Unverified | Exact title, channel, upload date, or URL |
 
 ## Recommended edits
 
