@@ -73,6 +73,13 @@ The clone-job submission also returns a `consent_log_id` linking to the consent 
 | `tts-mint-token` | `{showId, role}` | TTS overlay URL | Mints TTS overlay authentication tokens |
 | `obs-trending-feed` | Show data | Overlay data | Feeds trending overlay & ticker data for OBS |
 
+Subsystem note: the dump's `voice_tts` subset has 5 edge functions + 3 RPCs
+(including `recalculate_vod_revenue`) + 6 tables + 1 bucket. The 8-endpoint
+table above is the curated workflow: it includes `delete_host_source_channel`
+(classified `discord_yt` in the dump) and does not list
+`recalculate_vod_revenue`. The 8/3 counts describe the documented workflow,
+not a strict `voice_tts` subsystem filter.
+
 ### **3. Storage Buckets (1 bucket)**
 
 | **Bucket** | **Content** | **Access** |

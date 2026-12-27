@@ -32,16 +32,16 @@ arrangements.
 
 ## 2. Event-log inventory
 
-| Archive | Event rows | Distinct `log` IDs | Archive log files | Date range | Superchat rows | Superchat USD | TTS rows | TTS USD |
+| Archive | Event rows | Distinct `log` IDs | Files in `logs/` | Date range | Superchat rows | Superchat USD | TTS rows | TTS USD |
 |---|---:|---:|---:|---|---:|---:|---:|---:|
 | lolcowlive | 17,447 | 149 | 150 | 2024-02-06 → 2024-12-15 | 7,550 | $118,101.59 | 89 | $1,349.81 |
 | wings | 62,216 | 671 | 672 | 2023-01-14 → 2024-12-15 | 12,185 | $91,027.78 | 46 | $117.79 |
 
-The archive has 150/672 log files, while the parsed TSVs carry 149/671 distinct
-`log` IDs. One file per archive is not represented as an event-bearing unique
-log (likely empty or metadata-only); this was not audited file by file. The
-row totals above are the parsed event counts, not a claim that every archive
-file contributes events.
+The archive has 150/672 files in `logs/` (including `.gitkeep`), while the
+parsed TSVs carry 149/671 distinct `log` IDs. The extra file in each archive
+is the `logs/.gitkeep`; one file per archive is not an event-bearing log. The
+row totals above are the parsed event counts, not a claim that every file in
+`logs/` contributes events.
 
 Event types:
 
@@ -258,7 +258,8 @@ Successful VTTs:
 The caption text is substantive, not storyboard-only. `GsNb9m27uHg` is a short
 48-second video with 29 cues/995 characters; the larger files have many cues
 and long text runs. Empty cues are common in music/blank passages, not a sign
-of a missing track.
+of a missing track. Character counts are text characters after cue markup and
+blank lines; they are not file sizes.
 
 The `.info.json` files contain `automatic_captions` keys for 157 and 175
 language codes respectively, all in `json3` format. Those are YouTube

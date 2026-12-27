@@ -33,7 +33,7 @@ Keemstar is reported to keep a 50% revenue share while minimizing host payouts. 
 
 Voice cloning could amplify Deny/Attack/Reverse Victim-Offender tactics; that is a conceptual framework, not evidence of use. The dossier contains four alleged incidents (Lynx, Brantley, Sweet Tea, 1buffweeb) but no posts, records, or reporting. "I never said that" when audio exists is a fabrication risk, not proof.
 
-**EXTRACTED FROM:** ./lolcow_osint.db (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15)
+**EXTRACTED FROM:** ./lolcow_osint.db (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15). The dossier's corrected inventory is 158 assets (157 in that original snapshot).
 
 **FULL INVESTIGATION:** ./voice_cloning_infrastructure_report.md
 
