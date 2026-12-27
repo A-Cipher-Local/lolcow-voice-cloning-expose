@@ -203,6 +203,17 @@ viewers, 31 bans), 2023-05-17 ($962.39), 2024-04-11 ($853.94, 187 viewers,
 671 rows while the event TSV has 671 distinct log IDs; the archive has 672 log
 files, so the one-file caveat applies.
 
+The 51h38m row is in the source HTML, not a parser artifact:
+`remote_wings/html/index.html` lines 267–272 link `1731340805.html`. The parsed
+linked log contains 185 events from 2024-11-11 16:00:05 to 18:37:20 UTC
+(2h37m15s), one `start`, no `end`, 54 bans, and $123.32 in superchats. The HTML's
+11:00:05 is five hours before the log's 16:00:05 UTC, so the row's timezone/log-
+boundary treatment is also unclear. The row's $132.86 is $9.54 higher and its
+51h38m duration is far longer than the log span; the parsed log does not cover
+the full stated duration. The ban count matches. This is a source/log coverage
+discrepancy, not proof of a 51-hour stream; keep the row flagged and do not use
+its duration as a typical stream length.
+
 ### Correlations and parser sensitivity
 
 `analyze_correlations.py` uses a strict duration parser that requires both
