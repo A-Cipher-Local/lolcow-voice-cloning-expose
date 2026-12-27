@@ -77,5 +77,7 @@ Status key:
 | `blog_post.txt` (root) | Wrong counts (7 tables, 4 Discord commands, 8 edge functions) and unsourced "Multiple Reddit threads confirm" | Corrected to 5 edge + 3 RPC, 6 tables + 1 bucket, 3 Discord commands; unsourced quotes relabeled |
 | `quick_facts.txt` (root) | Same count errors; "confirmed by hosts" unsupported | Corrected counts and status; notes local DB is not in the public repo |
 | `share_instructions.txt` (root; keem: `docs/share_instructions.txt`) | Quick-copy line repeated "Documented"; stale repo/file list and wrong counts | Corrected; copy now warns that incidents are undocumented and lists actual repo files |
+| `discord_format.txt` (root; keem: `docs/discord_format.txt`) | Stale counts (8 edge functions, 7 tables), "confirmed" 50% quote, and "Documented" incidents | Corrected to 5+3 endpoints, 6 tables + 1 bucket, 5 admin routes; financial/incident claims labeled unverified/alleged |
+| `shareable_tweets.txt` (root; keem: `docs/shareable_tweets.txt`) | Stale counts, "Multiple Reddit threads confirm," "Documented across," and unsupported causal/motive claims | Corrected counts; claims labeled unverified/alleged/inference; causation and motive language removed or qualified |
 
 Do not publish rows 18–21 as fact; they are serious allegations requiring independent sourcing and legal review.

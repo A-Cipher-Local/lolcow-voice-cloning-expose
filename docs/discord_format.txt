@@ -1,0 +1,49 @@
+📢 DISCORD ANNOUNCEMENT — lolcow Voice Cloning Exposed
+
+NEW INVESTIGATION REVEALED:
+
+[lolcow.co Voice Cloning System](https://lolcow.co/)
+- Full ElevenLabs integration in platform backend
+- 8 voice-cloning endpoints (5 edge functions + 3 RPCs) for the complete workflow
+- 6 database tables + 1 storage bucket for host voice data
+- 5 admin routes (all auth-guarded)
+
+Evidence status: the endpoint/table/bucket/route inventory is client-side verified.
+The financial and incident claims below are unverified or alleged, not documented.
+
+FINANCIAL MOTIVE:
+- Keemstar: 50% revenue share (unverified community claim; no financial records)
+- Hosts: reported to receive less (unverified)
+- Voice cloning could keep 50% while paying fewer humans (inference, not measured)
+
+MANIPULATION TACTIC:
+- DARVO amplified via voice cloning (conceptual risk, not proof of use)
+- "I never said that" when audio exists (fabrication risk, not proof)
+- 4+ Keemstar incidents alleged
+- Alleged across Lynx, Brantley, Sweet Tea, 1buffweeb — no posts, records, or reporting in the dossier
+
+TECHNOLOGY:
+- ElevenLabs voice cloning
+- RVC models on Hugging Face: CappyAdams/lolcow-rvc-model-dump
+- YouTube VOD audio extraction
+- TTS overlays for live streams
+
+HOW TO HELP:
+- Report ElevenLabs TOS violations
+- Flag Hugging Face RVC models
+- Share this investigation
+- Critical thinking needed
+
+DISCUSSION QUESTIONS:
+1. How does this change your view of livestream content?
+2. Should AI voice cloning be regulated in media platforms?
+3. Does this explain host departure patterns (Boogie, Wings, Tommy C)?
+4. What platform policies need to change?
+
+READ FULL INVESTIGATION:
+./voice_cloning_infrastructure_report.md
+
+DATA SOURCE:
+./lolcow_osint.db (local snapshot; excluded from the public repository by .gitignore)
+
+#lolcow #Keemstar #VoiceCloning #AI #DARVO #MediaAccountability

@@ -1,0 +1,18 @@
+LOLCow VOICE CLONING — 10 QUICK FACTS
+
+1. lolcow.co's public client bundles contain an ElevenLabs host-voice cloning workflow (client-side verified)
+2. Admin UI describes cloning host voices via ElevenLabs Instant Voice Cloning
+3. 8 voice-cloning endpoints (5 edge functions + 3 RPCs)
+4. 6 database tables + 1 storage bucket (vod-audio-cache) with 3600s signed URL TTL
+5. 3 Discord RPC commands manage host source channels
+6. 5 admin routes control the system (all auth_guarded)
+7. RVC models are publicly available on Hugging Face; the asset exists, but its use is not established
+8. Clone-job submission returns a consent_log_id; the log records an admin attestation, not a host-signed document
+9. Community claims a 50% revenue split; no financial records are in the dossier — unverified
+10. DARVO escalation is alleged for four incidents; no posts, records, or reporting are in the dossier — unverified
+
+DATA: ./lolcow_osint.db (SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce) — local snapshot, not included in the public repo
+
+FULL INVESTIGATION: ./voice_cloning_infrastructure_report.md
+
+SHARE THESE FRAMING POINTS #lolcow #AI #VoiceCloning

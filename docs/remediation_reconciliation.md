@@ -1,7 +1,7 @@
 # Remediation Checklist Reconciliation
 
 Date: 2026-12-26  
-Scope: `/home/skull/lolcow_remediation_checklist.md` (root, 12 items) vs `/home/skull/keem-lolcow-dossier/docs/lolcow_remediation_checklist.md` (dossier, 12 items).
+Scope: root `lolcow_remediation_checklist.md` (12 items) vs `docs/lolcow_remediation_checklist.md` (dossier, 12 items).
 
 ## Counts
 

@@ -1,41 +1,41 @@
 === HOW TO SHARE THIS INVESTIGATION ===
 
 STEP 1: TWITTER/X
-- File: ./twitter_simple.txt
-- Or: ./shareable_tweets.txt
+- File: docs/twitter_simple.txt
+- Or: docs/shareable_tweets.txt
 - Hashtags: #lolcow #Keemstar #VoiceCloning #AI #DARVO #YouTubeDrama #ElevenLabs #TechEthics
 - Action: Post thread, pin to profile, quote-tweet major accounts
 - Caveat: the financial and incident claims in these drafts are unverified; keep the "reported/alleged" wording.
 
 STEP 2: REDDIT
-- r/LolcowLive: Copy ./reddit_post.txt
-- r/drama: Copy ./reddit_post.txt
-- r/h3h3productions: Copy ./reddit_post.txt
-- r/Keemstar: Copy ./reddit_post.txt
+- r/LolcowLive: Copy docs/reddit_post.txt
+- r/drama: Copy docs/reddit_post.txt
+- r/h3h3productions: Copy docs/reddit_post.txt
+- r/Keemstar: Copy docs/reddit_post.txt
 - Action: Post, engage with comments, pin to subreddit
 - Caveat: do not present the four alleged incidents or the 50% quote as documented fact.
 
 STEP 3: EMAIL JOURNALISTS
-- File: ./media_outreach_email.txt
+- File: docs/media_outreach_email.txt
 - Action: Send to technology, AI ethics, and creator rights journalists
 - Subject: lolcow.co Platform: Public Client Code Shows ElevenLabs Host-Voice Cloning Workflow
-- Attach: ./voice_cloning_infrastructure_report.md
+- Attach: docs/voice_cloning_infrastructure_report.md
 - Caveat: label the 50% split and the four incidents as unverified/alleged in the email body.
 
 STEP 4: BLOGS/WEBSITES
-- Blog post: ./blog_post.txt (if created)
-- One-liner: ./one_liner_summary.txt
-- Viral format: ./viral_copy_paste.txt (if created)
+- Blog post: docs/blog_post.txt
+- One-liner: docs/one_liner_summary.txt
+- Viral format: docs/shareable_tweets.txt (10-tweet thread) or docs/viral_copy_paste.txt (if created)
 - Action: Publish, cross-post, share on social media
 
 STEP 5: DISCORD COMMUNITIES
-- File: ./discord_format.txt
-- Quick facts: ./quick_facts.txt (if created)
+- File: docs/discord_format.txt
+- Quick facts: docs/quick_facts.txt
 - Action: Post in relevant servers, engage with discussion
 
 STEP 6: GITHUB REPOSITORY
-- Repository: ./
-- Files: docs/voice_cloning_infrastructure_report.md, docs/technical_verification.md, docs/claim_ledger.md, docs/reddit_post.txt, docs/twitter_simple.txt, docs/media_outreach_email.txt, docs/one_liner_summary.txt, docs/share_instructions.txt
+- Dossier repo (this repo): README.md, docs/ (report, technical verification, claim ledger, deep-dive log, remediation notes, all share drafts), exports/reconciliation_delta.json, scripts/
+- Public share bundle (flat staging copy): ../lolcow-voice-cloning-infrastructure/ — report, technical_verification.md, claim_ledger.md, reddit_post.txt, twitter_simple.txt, media_outreach_email.txt, one_liner_summary.txt, quick_facts.txt, blog_post.txt, discord_format.txt, shareable_tweets.txt, share_instructions.txt
 - Action: Fork, star, issue, discussion
 - URL: (git repository path)
 
@@ -53,8 +53,8 @@ STEP 8: DIRECT OUTREACH
 
 STEP 9: VERIFICATION EVERYWHERE
 - SHA256: faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce
-- Database: ./lolcow_osint.db (local snapshot; excluded from this repository by .gitignore)
-- Report: ./voice_cloning_infrastructure_report.md
+- Database: ../lolcow_osint.db (workspace root; local snapshot; excluded from this repository by .gitignore)
+- Report: docs/voice_cloning_infrastructure_report.md
 - Action: Include verification in every post/share; state that the database is a local snapshot, not a public artifact.
 
 STEP 10: ONGOING MONITORING
@@ -70,8 +70,8 @@ STEP 10: ONGOING MONITORING
 • "Voice cloning is alleged to enable DARVO: 'I never said that' when fabricated audio exists — conceptual risk, not proof."
 • "RVC models on Hugging Face: CappyAdams/lolcow-rvc-model-dump (asset exists; use not established)."
 • "Alleged across 4+ Keemstar incidents (Lynx, Brantley, Sweet Tea, 1buffweeb); no documents in the dossier."
-• "Full investigation: ./voice_cloning_infrastructure_report.md"
-• "Data: ./lolcow_osint.db (SHA256: faa58258...) — local snapshot, not in the public repo"
+• "Full investigation: docs/voice_cloning_infrastructure_report.md"
+• "Data: ../lolcow_osint.db (SHA256: faa58258...) — local snapshot, not in the public repo"
 
 SPREAD THE WORD EVERYWHERE:
 Each share, post, and mention increases awareness of AI voice cloning in media platforms.

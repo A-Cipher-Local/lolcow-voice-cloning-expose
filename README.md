@@ -6,6 +6,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/voice_cloning_infrastructure_report.md` — Primary investigation write-up (updated baseline).
 - `docs/technical_verification.md` — Live client-code verification of the voice-cloning surface (2026-12-26).
 - `docs/claim_ledger.md` — Evidence-status ledger for non-technical claims, financial quotes, and DARVO allegations (2026-12-26).
+- `docs/deep_dive_2026-12-26.md` — Deep-dive evidence log: external targets, subdomain/JS/client-key scans, transcript retries, and cross-references (2026-12-26).
 - `docs/lolcow_remediation_checklist.md` — Remediation notes.
 - `docs/remediation_reconciliation.md` — Reconciles the root and dossier checklists; corrects the severity breakdown and the `[x]` vs Pending status conflict (2026-12-26).
 - `docs/media_outreach_email.txt` — Draft outreach pitch.
@@ -13,6 +14,10 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/reddit_post.txt` — Draft Reddit post.
 - `docs/twitter_simple.txt` — Draft thread text.
 - `docs/share_instructions.txt` — Sharing workflow and safe copy-paste framing.
+- `docs/quick_facts.txt` — 10-point quick-facts draft.
+- `docs/blog_post.txt` — Long-form blog draft.
+- `docs/discord_format.txt` — Discord announcement draft.
+- `docs/shareable_tweets.txt` — 10-tweet thread alternative.
 - `exports/reconciliation_delta.json` — Exported reconciliation snapshot.
 - `scripts/` — Local query, DNS audit, chunk-fetch, and bridge helper scripts.
 
@@ -24,4 +29,4 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.
 - **Count reconciliation:** Counts were checked against `scripts/supa_dump.txt` (157 assets: 28 edge functions, 47 RPCs, 79 tables, 3 storage buckets). `voice_tts` holds 15 assets (5 edge functions, 3 RPCs, 6 tables, 1 bucket). The public drafts use "8 voice-cloning endpoints" (5 edge functions + 3 RPCs), "6 tables + 1 bucket", and 3 host-source Discord RPC commands.
 - **Unverified claims:** Revenue-split quotes, intent/DARVO interpretations, and the "50% while paying fewer humans" narrative remain draft commentary rather than audited proof. The technical endpoint/table/bucket inventory was verified against live client bundles on 2026-12-26; server-side edge-function behavior is not public.
-- **Public footprint:** `A-Cipher-Local/lolcow-voice-cloning-expose` is public. As of 2026-12-26 it was synced to this corrected report, claim ledger, and drafts; the older 13,711-byte snapshot with outdated counts and unsourced wording is no longer live. If using an older clone, replace it.
+- **Public footprint:** `A-Cipher-Local/lolcow-voice-cloning-expose` is public. As of 2026-12-26 it was synced to this corrected report, claim ledger, deep-dive log, and drafts; the older 13,711-byte snapshot with outdated counts and unsourced wording is no longer live. If using an older clone, replace it.
