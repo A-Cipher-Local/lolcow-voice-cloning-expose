@@ -21,6 +21,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/shareable_tweets.txt` — 10-tweet thread alternative.
 - `exports/reconciliation_delta.json` — Exported reconciliation snapshot.
 - `scripts/` — Local query, DNS audit, and chunk-fetch helper scripts.
+- **Local query helper:** `scripts/query_lolcow.py` opens the local DB read-only and redacts known credential-shaped values (`ra=*** base64/JWT/API-key patterns) before printing; it does not write the DB.
 
 ## Claim Status
 
