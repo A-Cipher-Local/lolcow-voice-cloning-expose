@@ -7,6 +7,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/technical_verification.md` — Live client-code verification of the voice-cloning surface (2026-12-26).
 - `docs/claim_ledger.md` — Evidence-status ledger for non-technical claims, financial quotes, and DARVO allegations (2026-12-26).
 - `docs/deep_dive_2026-12-26.md` — Deep-dive evidence log: external targets, subdomain/JS/client-key scans, transcript retries, and cross-references (2026-12-26; 2026-12-27 addendum on closure union, HF check, and live recheck).
+- `docs/content_deep_dive_2026-12-27.md` — Content archive audit: event-log counts, TTS slices, stream-history reconciliation, transcript/media manifests, and Supabase count cross-checks (2026-12-27).
 - `docs/lolcow_remediation_checklist.md` — Remediation notes.
 - `docs/remediation_reconciliation.md` — Reconciles the root and dossier checklists; corrects the severity breakdown and the `[x]` vs Pending status conflict (2026-12-26).
 - `docs/media_outreach_email.txt` — Draft outreach pitch.

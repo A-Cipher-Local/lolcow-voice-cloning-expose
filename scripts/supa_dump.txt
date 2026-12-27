@@ -113,46 +113,46 @@
 113|table|lcx_triggers|useLcxNetWorth-MfQ_HnJX.js|LCX trade triggers|lcx
 114|table|lcx_watchlists|useLcxNetWorth-MfQ_HnJX.js|LCX user watchlists|lcx
 115|table|stories|useStories-1GF8P4f_.js|Story entries|moderation_core
-117|rpc|lcx_get_leaderboard|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX leaderboard (p_limit)|lcx
-118|rpc|lcx_get_price_history|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX price history (p_user_id, p_hours)|lcx
-119|rpc|lcx_get_browse_stocks|useLcxNetWorth-MfQ_HnJX.js|Browses LCX stocks (p_limit, p_offset, p_sort, p_search)|lcx
-120|rpc|lcx_quote_trade|useLcxNetWorth-MfQ_HnJX.js|Quotes LCX trade (p_stock_user_id, p_side, p_shares)|lcx
-121|rpc|lcx_get_stock_meta|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX stock metadata (p_stock_user_id)|lcx
-122|rpc|lcx_get_user_achievements|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX user achievements (p_user_id)|lcx
-123|rpc|lcx_compute_etf_price|useLcxNetWorth-MfQ_HnJX.js|Computes ETF NAV/price (p_etf_id)|lcx
-124|rpc|lcx_etf_components_resolved|useLcxNetWorth-MfQ_HnJX.js|Resolves ETF component members (p_etf_id)|lcx
-125|table|host_source_channels|useVoiceCloning-Bx9LFoG2.js|Source channels configured per host for voice/VOD prep|voice_tts
-126|rpc|add_host_source_channel|useVoiceCloning-Bx9LFoG2.js|Adds source channel (p_host_discord_id, p_youtube_channel_id_text)|voice_tts
-127|rpc|set_host_source_channel_primary|useVoiceCloning-Bx9LFoG2.js|Sets primary host source channel (p_host_discord_id, p_youtube_channel_id)|voice_tts
-128|rpc|get_users_by_fingerprint|AdminUsers-EplhYR4X.js|Looks up users sharing a device fingerprint (p_fingerprint)|discord_yt
-129|rpc|get_guilds_for_user|AdminUsers-EplhYR4X.js|Fetches Discord guilds for a user UUID (user_uuid)|discord_yt
-130|rpc|bump_schedule_share_view|scheduleShareService-j46W_Gpz.js|Increments view counter on a shared schedule link|shows_payroll
-131|rpc|create_schedule_share|scheduleShareService-j46W_Gpz.js|Creates a shareable schedule link/record|shows_payroll
-132|rpc|publish_live_schedule|scheduleShareService-j46W_Gpz.js|Publishes live schedule state|shows_payroll
-133|rpc|replace_host_availability_slots|timezone-Bf1BayO3.js|Batch replaces host availability slots|shows_payroll
-134|rpc|lcx_casino_get_leaderboards|casino-lobby-D6-PXazF.js|Fetches LCX casino leaderboards|lcx
-135|rpc|lcx_check_trade_eligibility|useLcxTrader-BVQnawCz.js|Checks LCX trade eligibility for user/order|lcx
-136|rpc|lcx_get_portfolio|useLcxTrader-BVQnawCz.js|Fetches LCX trader portfolio positions/state|lcx
-137|rpc|reply_to_ban_appeal|types-ClFhj42r.js|Submits admin/moderator reply to a ban appeal|moderation_core
-138|rpc|reorder_stories|useStories-1GF8P4f_.js|Reorders story items|moderation_core
-139|rpc|submit_votes_atomic|YouTubeLinkTest-CVfJoLnb.js|Atomically submits election/poll votes|moderation_core
-140|rpc|pet_reset|Barn-DtY0T0GU.js|Resets pet state/items in Barn|moderation_core
-141|rpc|submit_crossing_score|Crossing-Bm-xSwqv.js|Submits Crossing mini-game score|moderation_core
-142|rpc|get_newest_drops|AdminShopifySync-DTvcPS_g.js|Fetches newest merch/Shopify drops|merch_shop
-143|rpc|search_all_guilds|AdminGuildSearch-CVcLI5V0.js|Searches across indexed Discord guilds|discord_yt
-144|table|giveaway_discount_codes|AdminGiveawayClaims-Cjpfc5w1.js|Tracks issued giveaway discount codes and redemption metadata|merch_shop
-145|table|tts_overlay_tokens|ttsTokenService-BoS_lLnI.js|Stores per-show/host TTS overlay authentication tokens|voice_tts
-146|table|tts_show_config|AdminTtsShow-sXAK19hc.js|Per-show TTS voice, rate, and overlay configuration|voice_tts
-147|table|announcements|index-DpxFxTyJ.js|Discovered via .from('announcements') across 141 cached chunks|moderation_core
-151|rpc|assign_admin_role|index-DpxFxTyJ.js|Discovered via .rpc('assign_admin_role') role management RPC|moderation_core
-152|rpc|remove_admin_role|index-DpxFxTyJ.js|Discovered via .rpc('remove_admin_role') role management RPC|moderation_core
-153|rpc|has_role|index-DpxFxTyJ.js|Discovered via .rpc('has_role') authorization check RPC|moderation_core
-154|rpc|is_curator|index-DpxFxTyJ.js|Discovered via .rpc('is_curator') authorization check RPC|moderation_core
-155|rpc|is_host|index-DpxFxTyJ.js|Discovered via .rpc('is_host') authorization check RPC|moderation_core
-156|edge_function|refresh-curator-access|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/refresh-curator-access|moderation_core
-157|edge_function|shopify-storefront|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/shopify-storefront|merch_shop
-158|edge_function|store-discord-oauth-tokens|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/store-discord-oauth-tokens|discord_yt
-159|edge_function|sync-show-hosts|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/sync-show-hosts|discord_yt
-160|edge_function|upsert-device|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/upsert-device|infra_ops
-161|rpc|get_membership_breakdown_for_month|4c001dd8622f2d8b8b71de8da27d92fb4a84d148721635e874b1f46aba181361.js|Historical channel membership breakdown by month/year (client query)|shows_payroll
-162|rpc|sum_superchat_events_by_channel_for_month_year|4c001dd8622f2d8b8b71de8da27d92fb4a84d148721635e874b1f46aba181361.js|Sums superchat events by channel for month/year (historical totals)|shows_payroll
+116|rpc|lcx_get_leaderboard|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX leaderboard (p_limit)|lcx
+117|rpc|lcx_get_price_history|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX price history (p_user_id, p_hours)|lcx
+118|rpc|lcx_get_browse_stocks|useLcxNetWorth-MfQ_HnJX.js|Browses LCX stocks (p_limit, p_offset, p_sort, p_search)|lcx
+119|rpc|lcx_quote_trade|useLcxNetWorth-MfQ_HnJX.js|Quotes LCX trade (p_stock_user_id, p_side, p_shares)|lcx
+120|rpc|lcx_get_stock_meta|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX stock metadata (p_stock_user_id)|lcx
+121|rpc|lcx_get_user_achievements|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX user achievements (p_user_id)|lcx
+122|rpc|lcx_compute_etf_price|useLcxNetWorth-MfQ_HnJX.js|Computes ETF NAV/price (p_etf_id)|lcx
+123|rpc|lcx_etf_components_resolved|useLcxNetWorth-MfQ_HnJX.js|Resolves ETF component members (p_etf_id)|lcx
+124|table|host_source_channels|useVoiceCloning-Bx9LFoG2.js|Source channels configured per host for voice/VOD prep|voice_tts
+125|rpc|add_host_source_channel|useVoiceCloning-Bx9LFoG2.js|Adds source channel (p_host_discord_id, p_youtube_channel_id_text)|voice_tts
+126|rpc|set_host_source_channel_primary|useVoiceCloning-Bx9LFoG2.js|Sets primary host source channel (p_host_discord_id, p_youtube_channel_id)|voice_tts
+127|rpc|get_users_by_fingerprint|AdminUsers-EplhYR4X.js|Looks up users sharing a device fingerprint (p_fingerprint)|discord_yt
+128|rpc|get_guilds_for_user|AdminUsers-EplhYR4X.js|Fetches Discord guilds for a user UUID (user_uuid)|discord_yt
+129|rpc|bump_schedule_share_view|scheduleShareService-j46W_Gpz.js|Increments view counter on a shared schedule link|shows_payroll
+130|rpc|create_schedule_share|scheduleShareService-j46W_Gpz.js|Creates a shareable schedule link/record|shows_payroll
+131|rpc|publish_live_schedule|scheduleShareService-j46W_Gpz.js|Publishes live schedule state|shows_payroll
+132|rpc|replace_host_availability_slots|timezone-Bf1BayO3.js|Batch replaces host availability slots|shows_payroll
+133|rpc|lcx_casino_get_leaderboards|casino-lobby-D6-PXazF.js|Fetches LCX casino leaderboards|lcx
+134|rpc|lcx_check_trade_eligibility|useLcxTrader-BVQnawCz.js|Checks LCX trade eligibility for user/order|lcx
+135|rpc|lcx_get_portfolio|useLcxTrader-BVQnawCz.js|Fetches LCX trader portfolio positions/state|lcx
+136|rpc|reply_to_ban_appeal|types-ClFhj42r.js|Submits admin/moderator reply to a ban appeal|moderation_core
+137|rpc|reorder_stories|useStories-1GF8P4f_.js|Reorders story items|moderation_core
+138|rpc|submit_votes_atomic|YouTubeLinkTest-CVfJoLnb.js|Atomically submits election/poll votes|moderation_core
+139|rpc|pet_reset|Barn-DtY0T0GU.js|Resets pet state/items in Barn|moderation_core
+140|rpc|submit_crossing_score|Crossing-Bm-xSwqv.js|Submits Crossing mini-game score|moderation_core
+141|rpc|get_newest_drops|AdminShopifySync-DTvcPS_g.js|Fetches newest merch/Shopify drops|merch_shop
+142|rpc|search_all_guilds|AdminGuildSearch-CVcLI5V0.js|Searches across indexed Discord guilds|discord_yt
+143|table|giveaway_discount_codes|AdminGiveawayClaims-Cjpfc5w1.js|Tracks issued giveaway discount codes and redemption metadata|merch_shop
+144|table|tts_overlay_tokens|ttsTokenService-BoS_lLnI.js|Stores per-show/host TTS overlay authentication tokens|voice_tts
+145|table|tts_show_config|AdminTtsShow-sXAK19hc.js|Per-show TTS voice, rate, and overlay configuration|voice_tts
+146|table|announcements|index-DpxFxTyJ.js|Discovered via .from('announcements') across 141 cached chunks|moderation_core
+147|rpc|assign_admin_role|index-DpxFxTyJ.js|Discovered via .rpc('assign_admin_role') role management RPC|moderation_core
+148|rpc|remove_admin_role|index-DpxFxTyJ.js|Discovered via .rpc('remove_admin_role') role management RPC|moderation_core
+149|rpc|has_role|index-DpxFxTyJ.js|Discovered via .rpc('has_role') authorization check RPC|moderation_core
+150|rpc|is_curator|index-DpxFxTyJ.js|Discovered via .rpc('is_curator') authorization check RPC|moderation_core
+151|rpc|is_host|index-DpxFxTyJ.js|Discovered via .rpc('is_host') authorization check RPC|moderation_core
+152|edge_function|refresh-curator-access|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/refresh-curator-access|moderation_core
+153|edge_function|shopify-storefront|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/shopify-storefront|merch_shop
+154|edge_function|store-discord-oauth-tokens|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/store-discord-oauth-tokens|discord_yt
+155|edge_function|sync-show-hosts|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/sync-show-hosts|discord_yt
+156|edge_function|upsert-device|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/upsert-device|infra_ops
+157|rpc|get_membership_breakdown_for_month|4c001dd8622f2d8b8b71de8da27d92fb4a84d148721635e874b1f46aba181361.js|Historical channel membership breakdown by month/year (client query)|shows_payroll
+158|rpc|sum_superchat_events_by_channel_for_month_year|4c001dd8622f2d8b8b71de8da27d92fb4a84d148721635e874b1f46aba181361.js|Sums superchat events by channel for month/year (historical totals)|shows_payroll

@@ -59,6 +59,16 @@ Status key:
 | 26 | The marriage to Brantley was fake for tax purposes / a tax scam | Prior research claims; not in the current report | No direct evidence; a 2018 tax-fraud case involved a different James Brantley and is unrelated | Unsupported | Marriage/tax records, filings, or on-record evidence; do not publish without them |
 | 27 | "Somebody Vs Nobody" (2026-09-01) as a 1buffweeb video | Prior session notes / 1buffweeb section | YouTube search returned a different Stank Tank episode (`g2mt57NqDsc`), not that title/date | Unverified | Exact title, channel, upload date, or URL |
 
+## Content archive observations (supporting evidence, not publication claims)
+
+| # | Observation | Evidence | Status | What would settle it |
+|---|---|---|---|---|
+| 28 | lolcowlive 17,447 event rows / 149 distinct log IDs / 150 archive log files; wings 62,216 / 671 / 672; TTS slices 89/$1,349.81 and 46/$117.79 | Parsed event and TTS TSVs | Verified parsed archive aggregates; audience-generated chat/donation, not receipts | A verified TTS/donation export or platform revenue report |
+| 29 | `e3b0c44298fc1c14` is the SHA-256 of the empty string and an aggregate/system bucket, not a donor; top real lolcowlive hash `6192b33548e74740` $5,430.00; top wings hash `b71b1c6ff5f90eef` $4,549.93 | Parsed event TSVs | Verified as an archive artifact; hashes are pseudonymous, not names | Platform donor/payment records |
+| 30 | lolcowlive event/stream/empty-end sums all $118,101.59; wings event $91,027.78 vs stream $90,989.47 (gap $38.31) and empty aggregate $90,839.63 (gap $188.15); 2024-11-11 51h38m outlier; correlation parser changes n/r values | Parsed TSVs + `analyze_correlations.py` | Verified parsed data; wings gap and 51h row unresolved | Raw stream/export reconciliation and source logs |
+| 31 | 7/13 transcripts with text VTTs; 4 HTTP 429 IDs storyboard/image-only under `android,ios` (`sb0`-`sb3`, no video/audio) and DRM on web retries; 2 age-gated IDs; no text VTT | yt-dlp logs, `--list-formats`, `.info.json`, `.en.vtt` | Verified direct file/log check; not proof the videos contain no captions | Platform caption/accessibility records or on-platform transcript access |
+| 32 | Media manifest 17 rows (13 `ytsearch` with metadata / 4 `bing_media` blank owner/title); Supabase counts 79 rows, 26 nonzero/53 zero, voice/job tables 0 visible | `media_manifest.tsv`, `supabase_table_counts.tsv`, REST probes | Verified metadata-only; zero under anon/RLS is not proof of empty server tables | Server-side schema/export and authenticated row counts |
+
 ## Status of recommended edits
 
 - Applied: the report now reads "**Alleged Keemstar DARVO Incidents (not documented in this dossier):**" and the 50% quote is marked as a community quote with no archived links or dates.
