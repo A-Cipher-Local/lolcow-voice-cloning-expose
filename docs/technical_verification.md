@@ -6,11 +6,11 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 
 ## Evidence integrity
 
-- `chunks_cache/` originally contained 60 files: 56 were 0-byte placeholders and only 4 had content. None of the 4 substantive files contained the voice-cloning strings. The cache was repaired the same day by re-fetching the missing assets: first the 56 placeholders, then the 17 chunks referenced by the dump but not yet cached. It now holds 77 files, 0 zero-byte, 4.08 MB, with 51/51 dump-referenced chunks present.
+- `chunks_cache/` originally contained 60 files: 56 were 0-byte placeholders and only 4 had content. None of the 4 substantive files contained the voice-cloning strings. The cache was repaired the same day by re-fetching the missing assets: first the 56 placeholders, then the 17 chunks referenced by the dump but not yet cached. It now holds 78 files, 0 zero-byte, 4.10 MB, with 52/52 dump-referenced chunks present (the 2026-12-27 RPC correction added one chunk).
 - The `source_chunk` names in `scripts/supa_dump.txt` and the database are accurate, but the local cache was not. Every row below was confirmed by a live re-fetch, not by the cached placeholder.
 - The repaired cache is local only and is not committed to the dossier repository.
 
-**Full-corpus scan:** all 77 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They reference 20 distinct edge-function names and 46 distinct RPC names across all subsystems. The dump's 28 edge functions / 47 RPCs exceed that because some are called via direct fetch with hardcoded URLs — for example, `admin-manage-manual-token` is called with POST to add a manual token and DELETE `?user_id=` to revoke one. That endpoint manages virtual Discord account-link tokens (exempting a user from re-authentication), not TTS overlay tokens. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
+**Full-corpus scan:** all 78 cached chunks were scanned for `functions.invoke`, `.rpc`, `.from`, and `storage.from` calls. They reference 26 distinct edge-function names (6 `functions/v1/` paths + 20 `.invoke` calls) and 48 distinct RPC names across all subsystems. The dump's 28 edge functions exceed the 26 direct references because two are constructed/name-only (`merch-generate`, `tts-mint-token`); the 48 RPC names match the corrected dump exactly. Some edge functions are called via direct fetch with hardcoded URLs — for example, `admin-manage-manual-token` is called with POST to add a manual token and DELETE `?user_id=` to revoke one. That endpoint manages virtual Discord account-link tokens (exempting a user from re-authentication), not TTS overlay tokens. The voice-related subset matches the dump exactly; no additional voice-cloning endpoint or table names appear.
 
 ## Verified client-side surface
 
@@ -56,8 +56,8 @@ Method: re-fetched the nine chunks named in the dump; all returned HTTP 200. Thi
 
 ## Manifest integrity and external assets
 
-- All 157 rows in `scripts/supa_dump.txt` have their asset name present in the cited chunk (157/157).
-- The consent log table/schema is not in the 157-asset dump; only the client's `consent_log_id` reference and returned ID are visible.
+- All 158 rows in the corrected `scripts/supa_dump.txt` have their asset name present in the cited chunk (158/158); the original 2026-12-15 snapshot had 157/157.
+- The consent log table/schema is not in the 158-asset corrected dump (or the 157-asset original snapshot); only the client's `consent_log_id` reference and returned ID are visible.
 - The cited Hugging Face model dump exists: the API returns HTTP 200 for `CappyAdams/lolcow-rvc-model-dump`, pipeline `audio-to-audio`, tags `lolcow`/`youtube`/`rvc`, 10 files including `.pth`/`.index` pairs for ElamDoesTiktok, NovaOnline, and Pouboy, last modified 2026-09-12, 0 downloads. The README contains the quoted purpose and the community-section takedown offer. This verifies the asset's existence and wording, not how it was used.
 
 ## Fetched chunks

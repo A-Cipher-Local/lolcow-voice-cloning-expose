@@ -113,7 +113,6 @@
 113|table|lcx_triggers|useLcxNetWorth-MfQ_HnJX.js|LCX trade triggers|lcx
 114|table|lcx_watchlists|useLcxNetWorth-MfQ_HnJX.js|LCX user watchlists|lcx
 115|table|stories|useStories-1GF8P4f_.js|Story entries|moderation_core
-116|rpc|replace_host_availability_slot|timezone-Bf1BayO3.js|Replaces host availability slots ({day_of_week, hour}) by discord_id|shows_payroll
 117|rpc|lcx_get_leaderboard|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX leaderboard (p_limit)|lcx
 118|rpc|lcx_get_price_history|useLcxNetWorth-MfQ_HnJX.js|Fetches LCX price history (p_user_id, p_hours)|lcx
 119|rpc|lcx_get_browse_stocks|useLcxNetWorth-MfQ_HnJX.js|Browses LCX stocks (p_limit, p_offset, p_sort, p_search)|lcx
@@ -155,3 +154,5 @@
 158|edge_function|store-discord-oauth-tokens|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/store-discord-oauth-tokens|discord_yt
 159|edge_function|sync-show-hosts|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/sync-show-hosts|discord_yt
 160|edge_function|upsert-device|index-DpxFxTyJ.js|Discovered via functions.invoke / /functions/v1/upsert-device|infra_ops
+161|rpc|get_membership_breakdown_for_month|4c001dd8622f2d8b8b71de8da27d92fb4a84d148721635e874b1f46aba181361.js|Historical channel membership breakdown by month/year (client query)|shows_payroll
+162|rpc|sum_superchat_events_by_channel_for_month_year|4c001dd8622f2d8b8b71de8da27d92fb4a84d148721635e874b1f46aba181361.js|Sums superchat events by channel for month/year (historical totals)|shows_payroll

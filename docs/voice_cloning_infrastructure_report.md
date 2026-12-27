@@ -10,7 +10,7 @@
 
 ## **📋 EXECUTIVE SUMMARY**
 
-The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 157 assets, 8 documented voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, and 5 admin routes.
+The lolcow.co platform operates a **fully integrated voice cloning system** using ElevenLabs technology, baked into its Supabase backend. This is not a third-party add-on — it's core infrastructure spanning 7 subsystems, 158 corrected assets (157 in the original 2026-12-15 snapshot), 8 documented voice-cloning endpoints (5 edge functions + 3 RPCs), 6 database tables + 1 storage bucket, and 5 admin routes.
 
 **Key Finding:** The voice cloning system enables:
 - Host voice replication via ElevenLabs
@@ -22,7 +22,7 @@ The lolcow.co platform operates a **fully integrated voice cloning system** usin
 
 ### Evidence status at a glance
 
-- **Verified client-side:** the 157-asset inventory in `scripts/supa_dump.txt`; the voice-related subset (5 edge functions + 3 RPCs, 6 tables, 1 storage bucket, 3 Discord RPC commands, 5 admin routes); the Hugging Face model dump's existence and README wording; and the admin-UI consent/token/token-URL behavior recorded in `technical_verification.md`.
+- **Verified client-side:** the 158-asset corrected inventory in `scripts/supa_dump.txt` (157 in the original 2026-12-15 snapshot); the voice-related subset (5 edge functions + 3 RPCs, 6 tables, 1 storage bucket, 3 Discord RPC commands, 5 admin routes); the Hugging Face model dump's existence and README wording; and the admin-UI consent/token/token-URL behavior recorded in `technical_verification.md`.
 - **Not established:** server-side edge-function logic; whether queued jobs reach ElevenLabs; actual cloned voices in broadcasts; the 50% revenue split; host payout/headcount changes; and the four DARVO incidents. These are marked unsourced, alleged, or inference below.
 - **Source discipline:** this report does not treat a community quote, an alleged incident, or a causal inference as a verified fact. Where a claim is weaker than the inventory, it says so.
 
@@ -297,7 +297,7 @@ The lolcow.co platform operates a **sophisticated voice cloning infrastructure**
 
 **The voice cloning is not just a tech demo — it is a significant piece of platform infrastructure.** Whether it is a deliberate strategic component of the Keemstar/lolcow live financial and power ecosystem is an inference, not a finding: the client-side evidence establishes the capability and its integration, not the intent.
 
-**All data extracted from** `./lolcow_osint.db` (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15).
+**All data extracted from** `./lolcow_osint.db` (Supabase-backed SQLite database, 157 assets across 7 subsystems, generated 2026-12-15; this is the original snapshot, while `scripts/supa_dump.txt` is corrected to 158 assets on 2026-12-27).
 
 ---
 
