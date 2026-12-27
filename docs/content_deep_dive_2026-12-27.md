@@ -363,7 +363,7 @@ blocks and timestamps in the `.en.vtt` files. The transcript status list is
 `transcripts_status.tsv`. The media and Supabase counts are
 `media_manifest.tsv` and `supabase_table_counts.tsv`.
 
-No credentials, tokens, passwords, or connection strings were used or
-recorded. The public repo should keep `chunks_cache/` local/ignored and keep
-`lolcow_osint.db` out of shareable artifacts. This note is a working audit,
-not a public claim file.
+No credentials, tokens, passwords, or connection strings were used for this
+content analysis, and the public repo contains none. The public repo should
+keep `chunks_cache/` local/ignored and keep `lolcow_osint.db` out of shareable
+artifacts. This note is a working audit, not a public claim file.
