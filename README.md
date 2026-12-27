@@ -24,7 +24,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 
 ## Claim Status
 
-`docs/claim_ledger.md` is the authority for what the dossier proves, quotes without a source, alleges without documentation, or infers. The 2026-12-26 correction pass relabeled unsourced 50% quotes as unverified and the four DARVO incidents as alleged/not documented in every public draft. The report's financial-impact and conclusion language is labeled inference, and its revenue table is marked as a claim map rather than a financial disclosure. See the ledger's "Publication-artifact corrections" table.
+`docs/claim_ledger.md` is the authority for what the dossier proves, quotes without a source, alleges without documentation, or infers. The 2026-12-26 correction pass relabeled unsourced 50% quotes as unverified and the four DARVO incidents as alleged/not documented in every public draft. The report's financial-impact and conclusion language is labeled inference, and its revenue table is marked as a claim map rather than a financial disclosure. See the ledger's "Publication-artifact corrections" table. The 2026-12-27 content audit adds the event-log/TTS/stream-history/transcript reconciliation in `docs/content_deep_dive_2026-12-27.md`.
 
 ## Evidence & Scope Caveats
 - **Excluded artifacts:** `./lolcow_osint.db` (referenced in several drafts with SHA-256 `faa58258007debbc98f7300476e8184c9775e04be371c9909f339674281dcdce`) is ignored by `.gitignore` and not included in this repository.

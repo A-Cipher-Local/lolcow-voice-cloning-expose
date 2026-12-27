@@ -8,6 +8,10 @@ from db_helper import connect_readonly
 
 DB_PATH = Path(__file__).resolve().parent / "lolcow_osint.db"
 
+if not DB_PATH.exists():
+    print(f"Local database not found: {DB_PATH}", file=sys.stderr)
+    sys.exit(1)
+
 def normalize_fts_query(raw: str) -> str:
     # Quote hyphenated words like bot-api unless already wrapped in quotes
     def repl(match: re.Match) -> str:
