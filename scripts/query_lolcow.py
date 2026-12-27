@@ -1,8 +1,12 @@
-from db_helper import connect_readonly
 #!/usr/bin/env python3
-import re, sqlite3, sys
+import re
+import sqlite3
+import sys
+from pathlib import Path
 
-DB_PATH = "lolcow_osint.db"
+from db_helper import connect_readonly
+
+DB_PATH = Path(__file__).resolve().parent / "lolcow_osint.db"
 
 def normalize_fts_query(raw: str) -> str:
     # Quote hyphenated words like bot-api unless already wrapped in quotes

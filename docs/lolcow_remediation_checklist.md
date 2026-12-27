@@ -30,7 +30,7 @@ Source: ./lolcow_osint.db
    - **Severity**: medium
    - **Subsystem**: streaming_content
    - **Source**: AdminSuperChats-D_Uhd86X.js
-   - **Issue**: Calls https://bot-api.lolcow.co/api/report-card/generate with constant ra=48839b85b919bffe31641974778e6a45 and bulk-queues VODs in chunks of 100 into superchat_scan_queue
+   - **Issue**: Calls https://bot-api.lolcow.co/api/report-card/generate with a constant static `ra` value (32 hex chars; SHA-256 `a8e9009a704c8f4afe9a5eea14d7efb36bf2725498ca0a23218268c74c59b2f1`) and bulk-queues VODs in chunks of 100 into superchat_scan_queue
    - **Remediation**: Rotate the static `bot-api.lolcow.co` token and proxy `/api/report-card/generate` through an admin-authenticated Supabase Edge Function
    - **Status**: Pending
 
@@ -54,7 +54,7 @@ Source: ./lolcow_osint.db
    - **Severity**: medium
    - **Subsystem**: streaming_content
    - **Source**: YouTubeLinkTest-CVfJoLnb.js
-   - **Issue**: Se(l) appends literal suffix 'MS6yPPE+jH9Gpaz/OxJO+lxwhxDPxaeNOP6wAZS4fGxrMtNuVgCPFdVS4UUYSIFK ' and computes SHA-256 via crypto.subtle or a 32-bit dev-fallback- hex hash before submit_votes_atomic
+   - **Issue**: Se(l) appends a literal base64 salt suffix (65 chars; SHA-256 `0ff5dfa7f1ad1d53a94af7b121b272c9a33a40d09d49f1c3d344fdda820dd19e`) and computes SHA-256 via crypto.subtle or a 32-bit dev-fallback hex hash before submit_votes_atomic
    - **Remediation**: Remove the hardcoded salt string from `Se()` in client JS and reject non-cryptographic `dev-fallback-` hashes on the backend
    - **Status**: Pending
 

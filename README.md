@@ -20,7 +20,7 @@ Sanitized, read-only research notes staged for public sharing. Unrelated case fi
 - `docs/discord_format.txt` — Discord announcement draft.
 - `docs/shareable_tweets.txt` — 10-tweet thread alternative.
 - `exports/reconciliation_delta.json` — Exported reconciliation snapshot.
-- `scripts/` — Local query, DNS audit, chunk-fetch, and bridge helper scripts.
+- `scripts/` — Local query, DNS audit, and chunk-fetch helper scripts.
 
 ## Claim Status
 
