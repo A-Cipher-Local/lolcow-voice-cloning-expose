@@ -110,7 +110,7 @@ Source: ./lolcow_osint.db
 
 ---
 
-**Total Findings**: 12 (6 medium, 2 low, 4 info)  
+**Total Findings**: 12 (6 medium, 2 low, 4 info; #1 is grouped under High Priority for immediate action but is severity medium)
 **Critical Path**: Address all 6 medium-severity findings first  
 **Next Step**: Begin remediation with Finding #1 (DELETE URL template) and Finding #12 (SHA-256 salt)
 

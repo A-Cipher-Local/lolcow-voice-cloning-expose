@@ -6,8 +6,8 @@ Scope: root `lolcow_remediation_checklist.md` (12 items) vs `docs/lolcow_remedia
 ## Counts
 
 - **Root:** 12 findings. By section: MEDIUM 6 (all `[x]`), LOW 2 (all `[x]`), INFO 4 (3 `[x]`, #10 `[ ]`).
-- **Dossier:** 12 findings. The priority matrix places #1 under "High Priority," then 5 MEDIUM, 2 LOW, 4 INFO. The summary line says "6 medium, 3 low, 3 info" — that arithmetic is wrong.
-- If #1 is treated as MEDIUM, the correct breakdown is **6 medium, 2 low, 4 info**. If #1 is treated as HIGH, it is **1 high, 5 medium, 2 low, 4 info**.
+- **Dossier:** 12 findings. The priority matrix places #1 under "High Priority," then 5 MEDIUM, 2 LOW, 4 INFO. The summary line says "6 medium, 2 low, 4 info"; that is consistent with treating #1 as MEDIUM. The matrix heading places #1 under "High Priority," so a priority-only view is 1 high, 5 medium, 2 low, 4 info.
+- If #1 is treated as MEDIUM, the severity breakdown is **6 medium, 2 low, 4 info**. If #1 is treated as HIGH, it is **1 high, 5 medium, 2 low, 4 info**.
 
 ## Status discrepancy
 
@@ -23,7 +23,7 @@ Scope: root `lolcow_remediation_checklist.md` (12 items) vs `docs/lolcow_remedia
 
 ## Recommended corrections
 
-1. Change the dossier summary to "6 medium, 2 low, 4 info" (or split #1 out as high).
+1. Use the severity-based breakdown "6 medium, 2 low, 4 info"; either label the matrix's "High Priority" group as a priority grouping (not a severity count) or split #1 out as a separate high-severity item.
 2. Align status semantics; add a Status column and define what `[x]` means.
 3. Add the three non-listed hardening items or explicitly label the checklist as a prioritized subset.
 4. Keep #10 open in both documents.
